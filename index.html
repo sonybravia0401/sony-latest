@@ -1,0 +1,1991 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>索尼 最新发布 · 全部更新汇总</title>
+<meta name="theme-color" content="#f5f5f2">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="索尼最新发布">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<style>
+  *,*::before,*::after{box-sizing:border-box}
+  :root{
+    --bg:#f5f5f2; --card:#fff; --ink:#15161a; --ink2:#3e4249; --muted:#7a7f88;
+    --line:#e3e3dd; --line2:#eeeee9;
+    --blue:#2b3f9e; --blue-bg:#ecf0fb; --amber:#96551a; --amber-bg:#fbeee1;
+    --green:#0b7a55; --green-bg:#e5f5ee;
+    --hdr:70px;
+    --shadow:0 1px 2px rgba(20,22,26,.04),0 10px 28px -16px rgba(20,22,26,.22);
+  }
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    font-size:15px;line-height:1.6;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--blue)}
+  button{font-family:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  .num{font-variant-numeric:tabular-nums}
+
+  /* ---------- header ---------- */
+  .top{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .top-in{display:flex;align-items:center;justify-content:space-between;gap:14px;height:var(--hdr)}
+  .brand{display:flex;align-items:center;gap:12px;min-width:0}
+  .mark{width:34px;height:34px;border-radius:9px;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:800;font-size:16px;letter-spacing:-.04em;flex:none}
+  .brand .txt{min-width:0}
+  .eyebrow{font-size:10.5px;letter-spacing:.16em;color:var(--muted);font-weight:700;text-transform:uppercase;line-height:1.2}
+  h1{font-size:18px;font-weight:700;margin:2px 0 0;letter-spacing:-.01em;white-space:nowrap}
+  .top-right{display:flex;align-items:center;gap:12px;flex:none}
+  .updated{font-size:11.5px;color:var(--muted);text-align:right;line-height:1.45;white-space:nowrap}
+  .updated b{display:block;color:var(--ink2);font-weight:600;font-size:12px}
+  .pill{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 10px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);font-size:11.5px;font-weight:600;cursor:pointer;transition:.15s;white-space:nowrap}
+  .pill:hover{border-color:#cfcfc7;color:var(--ink2)}
+  .pill .dot{width:7px;height:7px;border-radius:50%;background:#b9bdc4;flex:none}
+  #statusShort{display:none}
+  .pill.live{color:var(--green);border-color:#cfe9dd;background:#f3fbf7}
+  .pill.live .dot{background:var(--green);box-shadow:0 0 0 3px rgba(11,122,85,.13)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:38px;padding:0 15px;border-radius:10px;border:1px solid var(--ink);background:var(--ink);color:#fff;font-size:13.5px;font-weight:650;cursor:pointer;transition:transform .15s,background .15s,box-shadow .15s;white-space:nowrap}
+  .btn:hover{background:#2b2d34;transform:translateY(-1px);box-shadow:0 6px 16px -8px rgba(0,0,0,.5)}
+  .btn:active{transform:none;box-shadow:none}
+  .btn:disabled{opacity:.62;cursor:default;transform:none;box-shadow:none}
+  .btn svg{flex:none}
+  .btn.busy svg{animation:spin .9s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  /* ---------- hero ---------- */
+  .hero{padding:24px 0 4px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px 17px 14px}
+  .stat .k{font-size:11.5px;color:var(--muted);font-weight:600;letter-spacing:.02em}
+  .stat .v{font-size:29px;font-weight:750;letter-spacing:-.03em;line-height:1.15;margin-top:7px}
+  .stat .v small{font-size:12px;font-weight:600;color:var(--muted);margin-left:5px;letter-spacing:0}
+  .stat .v.date{font-size:21px;letter-spacing:-.01em;padding-top:6px}
+  .stat .v.date small{margin-left:0;display:block;font-size:11.5px;font-weight:600;margin-top:3px}
+  .recent-alert{display:flex;align-items:center;gap:12px;margin:14px 0 0;padding:12px 14px;border-radius:12px;background:#fff6ec;border:1px solid #f3d7b8;color:#8a4a12}
+  .recent-alert[hidden]{display:none}
+  .ra-dot{width:9px;height:9px;border-radius:50%;background:#e07a1f;box-shadow:0 0 0 4px rgba(224,122,31,.14);flex:none}
+  .ra-txt{min-width:0;flex:1}
+  .ra-txt b{display:block;font-size:13.5px;font-weight:750;color:#7a3d08}
+  .ra-txt span{display:block;font-size:12px;color:#9a6230;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ra-btn{height:32px;padding:0 12px;border-radius:9px;border:1px solid #e5b985;background:#fff;color:#9a4b12;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap;flex:none}
+  .ra-btn:hover{background:#fff0df}
+  .ra-btn.on{background:#c2610f;border-color:#c2610f;color:#fff}
+
+  /* ---------- toolbar ---------- */
+  .bar{position:sticky;top:var(--hdr);z-index:50;background:rgba(245,245,242,.93);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:11px 0;margin-top:22px}
+  .bar-in{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .tabs{display:flex;background:#e8e8e2;padding:3px;border-radius:11px;gap:2px}
+  .tab{border:0;background:none;padding:6px 11px;border-radius:8px;font-size:12.5px;font-weight:650;color:#5c6169;cursor:pointer;transition:.15s;display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+  .tab:hover{color:var(--ink)}
+  .tab.active{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(20,22,26,.12)}
+  .tab i{font-style:normal;font-weight:600;font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .tab.active i{color:var(--ink2)}
+  .search{position:relative;flex:1 1 190px;min-width:160px}
+  .search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);color:#9aa0a8;pointer-events:none}
+  .search input{width:100%;height:36px;border:1px solid var(--line);border-radius:10px;background:#fff;padding:0 32px 0 34px;font-size:13.5px;color:var(--ink);outline:none;transition:.15s}
+  .search input::placeholder{color:#a4a9b1}
+  .search input::-webkit-search-cancel-button,.search input::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
+  .search input:focus{border-color:#c2c6ce;box-shadow:0 0 0 3px rgba(43,63,158,.07)}
+  .search .clr{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:24px;height:24px;border:0;background:none;color:#9aa0a8;cursor:pointer;border-radius:6px;display:none;place-items:center;padding:0}
+  .search .clr:hover{background:#f1f1ec;color:var(--ink2)}
+  .search.has .clr{display:grid}
+  .sel{height:36px;border:1px solid var(--line);border-radius:10px;background:#fff;padding:0 26px 0 10px;font-size:12.5px;font-weight:600;color:var(--ink2);cursor:pointer;appearance:none;outline:none;
+    background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%237a7f88' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;background-position:right 8px center}
+  .sel:focus{border-color:#c2c6ce;box-shadow:0 0 0 3px rgba(43,63,158,.07)}
+  .sel:disabled{background-color:#f4f4f0;color:#a4a9b1;cursor:not-allowed;opacity:1}
+  .chip{display:none;align-items:center;gap:6px;height:36px;padding:0 12px;border-radius:10px;border:1px solid #cfe9dd;background:#f2fbf7;color:var(--green);font-size:12.5px;font-weight:650;cursor:pointer;white-space:nowrap}
+  .chip.on{background:var(--green);border-color:var(--green);color:#fff}
+  .chip.show{display:inline-flex}
+  .bar .count{font-size:12px;color:var(--muted);margin-left:auto;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .bar-top{margin-bottom:8px}
+  .bar-filters{gap:8px}
+  .cat-box{display:flex;align-items:center;gap:6px;min-width:0}
+  .cat-box .dd{flex:none}
+  .cat-btn{min-width:152px;max-width:220px}
+  .model-btn{min-width:132px;max-width:210px}
+  .dd{position:relative;min-width:0;max-width:100%}
+  .dd-btn{display:inline-flex;align-items:center;gap:6px;max-width:100%;text-align:left;line-height:1.2}
+  .dd-btn .dd-txt{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0;flex:1}
+  .dd-btn[aria-expanded="true"]{border-color:#c2c6ce;box-shadow:0 0 0 3px rgba(43,63,158,.07)}
+  .dd-btn:disabled{background-color:#f4f4f0;color:#a4a9b1;cursor:not-allowed;opacity:1}
+  .dd-panel{position:absolute;left:0;top:calc(100% + 6px);z-index:70;width:322px;max-width:calc(100vw - 28px);background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 44px -16px rgba(20,22,26,.34),0 2px 6px rgba(20,22,26,.05);overflow:hidden}
+  .dd-panel[hidden]{display:none}
+  .dd-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 13px 9px;font-size:12px;font-weight:700;color:var(--ink2);border-bottom:1px solid var(--line2)}
+  .link-btn{border:0;background:none;padding:0;font-size:12px;font-weight:650;color:var(--blue);cursor:pointer}
+  .link-btn:hover{text-decoration:underline}
+  .dd-list{max-height:min(46vh,352px);overflow:auto;padding:5px 6px 7px;-webkit-overflow-scrolling:touch}
+  .cat-grp{padding:4px 2px 7px}
+  .cat-grp + .cat-grp{border-top:1px solid var(--line2)}
+  .cat-row{display:flex;align-items:center;gap:8px;padding:5px 7px;border-radius:7px;cursor:pointer;font-size:13px;font-weight:650;color:var(--ink)}
+  .cat-row:hover{background:#f7f7f4}
+  .cat-row input{width:15px;height:15px;accent-color:var(--blue);flex:none;margin:0}
+  .cat-row .cat-n{margin-left:auto;font-size:11.5px;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
+  .cat-subs{display:flex;flex-wrap:wrap;gap:4px 5px;padding:5px 7px 1px 30px}
+  .sub-cat{display:inline-flex;align-items:center;gap:4px;font-size:11px;color:#858a92;background:#f5f5f1;border:1px solid #ecece6;border-radius:6px;padding:1.5px 6px;line-height:1.55;white-space:nowrap}
+  .sub-cat i{font-style:normal;font-size:10.5px;color:#a9aeb6;font-variant-numeric:tabular-nums}
+  .dd-foot{display:flex;align-items:center;gap:8px;padding:9px 12px;border-top:1px solid var(--line2);background:#fcfcfa}
+  .dd-hint{font-size:11px;color:#959aa2;line-height:1.45;flex:1;min-width:0}
+  .dd-foot .btn{flex:none}
+  .mp-search{position:relative;margin:10px 12px 8px}
+  .mp-search svg{position:absolute;left:10px;top:50%;transform:translateY(-50%);color:#9aa0a8;pointer-events:none}
+  .mp-search input{width:100%;height:34px;border:1px solid var(--line);border-radius:9px;background:#fff;padding:0 32px 0 30px;font-size:13px;color:var(--ink);outline:none;transition:.15s}
+  .mp-search input::-webkit-search-cancel-button,.mp-search input::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
+  .mp-search .clr{position:absolute;right:5px;top:50%;transform:translateY(-50%);width:24px;height:24px;border:0;background:none;color:#9aa0a8;cursor:pointer;border-radius:6px;display:none;place-items:center;padding:0}
+  .mp-search .clr:hover{background:#f1f1ec;color:var(--ink2)}
+  .mp-search.has .clr{display:grid}
+  .mp-search input::placeholder{color:#a4a9b1}
+  .mp-search input:focus{border-color:#c2c6ce;box-shadow:0 0 0 3px rgba(43,63,158,.07)}
+  .mp-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 14px 7px;font-size:11.5px;color:var(--muted)}
+  .mp-all{display:inline-flex;align-items:center;gap:6px;cursor:pointer;font-weight:600;color:var(--ink2);font-size:12px}
+  .mp-all input{width:14px;height:14px;margin:0;accent-color:var(--blue)}
+  .mp-all input:disabled{cursor:not-allowed}
+  .mp-picked{font-variant-numeric:tabular-nums;max-width:66%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .mp-list{max-height:min(38vh,264px);padding:2px 6px 6px}
+  .mp-item{display:flex;align-items:center;gap:8px;padding:5px 8px;border-radius:7px;cursor:pointer;font-size:12.5px;color:var(--ink2);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  .mp-item:hover{background:#f7f7f4}
+  .mp-item input{width:14px;height:14px;margin:0;accent-color:var(--blue);flex:none}
+  .mp-item .mp-name{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .mp-item .mp-n{font-size:11px;color:var(--muted);flex:none;font-variant-numeric:tabular-nums;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+  .mp-empty{padding:18px 12px;text-align:center;font-size:12px;color:var(--muted)}
+  .mp-foot{border-top:1px solid var(--line2);padding:9px 12px;background:#fcfcfa;display:flex;flex-direction:column;gap:8px}
+  .mp-add{height:34px;border-radius:9px;border:1px solid #cfd6ee;background:#f3f6fd;color:var(--blue);font-size:12.5px;font-weight:700;cursor:pointer;padding:0 10px;width:100%;transition:.15s}
+  .mp-add:hover{background:#e8eefb}
+  .mp-acts{display:flex;align-items:center;gap:6px}
+  .mp-acts .btn{height:32px;flex:1}
+  .mp-acts .btn.ghost{flex:none;padding:0 8px}
+  .star-btn{height:36px;padding:0 10px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--muted);font-size:12px;font-weight:650;cursor:pointer;white-space:nowrap;transition:.15s;flex:none}
+  .star-btn:hover{border-color:#c9c9c1;color:var(--ink2)}
+  .star-btn.is-default{background:#fff7e8;border-color:#f0d9ad;color:#8a5a12}
+  .chip.recent-chip{display:inline-flex;border-color:#f0d2ae;background:#fff8ef;color:#a2560f}
+  .chip.recent-chip.on{background:#c2610f;border-color:#c2610f;color:#fff}
+  .chip.recent-chip i{font-style:normal;font-size:11px;opacity:.78;font-variant-numeric:tabular-nums}
+  .recent-tag{display:inline-flex;align-items:center;font-size:10.5px;font-weight:750;padding:2.5px 6px;border-radius:6px;background:#fff0e0;color:#b45309;border:1px solid #f5d6b3}
+  .item.recent{background:#fffbf6}
+  .item.recent:hover{background:#fff7ef}
+  .item.recent.flash{background:#f4fbf7}
+
+  /* ---------- 固件版本速查 ---------- */
+  .fw-open{display:inline-flex;align-items:center;gap:5px;height:32px;padding:0 11px;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--ink2);font-size:12px;font-weight:650;cursor:pointer;white-space:nowrap;transition:.15s;flex:none}
+  .fw-open:hover{border-color:#c9c9c1;background:#fbfbf9;color:var(--ink)}
+  .fw-open svg{color:var(--muted);flex:none}
+  .fw-panel{max-width:800px;padding:24px 24px 0;display:flex;flex-direction:column;overflow:hidden}
+  .fw-panel h2{margin:0 0 6px}
+  .fw-sub{margin:0 0 14px !important;font-size:12.5px !important;color:#6d727a !important;line-height:1.68 !important}
+  .fw-sub b{color:var(--ink2);font-weight:650}
+  .fw-tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;position:relative}
+  .fw-tools .search{flex:1 1 220px;min-width:180px}
+  .fw-cats{display:flex;gap:5px;flex-wrap:wrap}
+  .fw-chip{height:30px;padding:0 10px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink2);font-size:12px;font-weight:650;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:5px;transition:.15s}
+  .fw-chip:hover{border-color:#c9c9c1}
+  .fw-chip i{font-style:normal;font-size:10.5px;color:var(--muted);font-variant-numeric:tabular-nums;font-weight:600}
+  .fw-chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+  .fw-chip.on i{color:rgba(255,255,255,.72)}
+  .fw-sort{height:30px;padding:0 9px;border-radius:8px;border:1px dashed var(--line);background:#fff;color:var(--muted);font-size:11.5px;font-weight:650;cursor:pointer;white-space:nowrap;flex:none}
+  .fw-sort:hover{border-color:#c9c9c1;color:var(--ink2)}
+  .fw-pick{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 10px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink2);font-size:12px;font-weight:650;cursor:pointer;white-space:nowrap;flex:none;transition:.15s}
+  .fw-pick:hover{border-color:#c9c9c1;color:var(--ink)}
+  .fw-pick.on{border-color:#c3cdf0;background:#f2f5fd;color:var(--blue)}
+  .fw-pick b{font-weight:750;font-variant-numeric:tabular-nums}
+  .fw-pick-panel{position:absolute;left:0;top:calc(100% + 8px);z-index:8;width:min(400px,100%);max-height:calc(88vh - 210px);overflow:auto;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 44px -16px rgba(20,22,26,.34),0 2px 6px rgba(20,22,26,.05)}
+  .fw-pick-panel[hidden]{display:none}
+  .fw-pick-panel .mp-list{max-height:min(26vh,220px)}
+  .fw-pick-panel .mp-item .mp-n{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;max-width:96px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .fw-sub .fw-unpick{display:inline-flex;align-items:center;height:22px;padding:0 8px;margin-left:2px;border-radius:6px;border:1px solid var(--line);background:#fff;color:var(--blue);font-size:11.5px;font-weight:700;cursor:pointer;vertical-align:1px}
+  .fw-sub .fw-unpick:hover{background:#f2f5fd;border-color:#c3cdf0}
+  .fw-body{overflow:auto;flex:1 1 auto;min-height:0;margin:0 -24px;padding:0 24px 20px;border-top:1px solid var(--line2)}
+  .fw-sec{margin-top:16px}
+  .fw-sec-h{display:flex;align-items:baseline;gap:8px;margin:0 2px 7px}
+  .fw-sec-h b{font-size:13.5px;font-weight:750;color:var(--ink)}
+  .fw-sec-h span{font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .fw-table{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .fw-row{display:grid;grid-template-columns:minmax(0,1fr) 180px 104px 60px;align-items:center;gap:10px;padding:8px 13px;border-top:1px solid var(--line2);text-decoration:none;color:inherit;font-size:12.5px}
+  .fw-row:first-child{border-top:0}
+  .fw-row:hover{background:#fafaf7}
+  .fw-row .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-weight:650;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .fw-row .v{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px;color:var(--ink2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .fw-row .v.none{color:#b0b4bb}
+  .fw-row .d{font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+  .fw-row .d.recent{color:#b45309;font-weight:700}
+  .fw-row .go{font-size:11.5px;color:#8a8f97;text-align:right;white-space:nowrap}
+  .fw-row:hover .go{color:var(--blue)}
+  .fw-empty{padding:44px 10px;text-align:center;color:var(--muted);font-size:13px}
+
+  /* ---------- list ---------- */
+  main{padding-bottom:40px}
+  .year{margin-top:24px}
+  .year-head{display:flex;align-items:center;gap:10px;margin:0 2px 10px}
+  .year-head .y{font-size:15px;font-weight:750;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+  .year-head .c{font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .year-head .ln{flex:1;height:1px;background:var(--line)}
+  .list{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .item{padding:17px 19px 15px;border-top:1px solid var(--line2);display:grid;grid-template-columns:56px 1fr;gap:14px;transition:background .15s}
+  .list .item:first-child{border-top:0}
+  .item:hover{background:#fcfcfa}
+  .item.flash{background:#f4fbf7}
+  .date{padding-top:1px}
+  .date .md{font-size:14.5px;font-weight:750;letter-spacing:-.01em;font-variant-numeric:tabular-nums;color:var(--ink)}
+  .date .hm{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums;margin-top:1px}
+  .date .yr{font-size:11px;color:#a4a9b1;font-variant-numeric:tabular-nums}
+  .meta{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+  .badge{display:inline-flex;align-items:center;font-size:11px;font-weight:700;padding:2.5px 7px;border-radius:6px;letter-spacing:.02em}
+  .badge.ann{background:var(--blue-bg);color:var(--blue)}
+  .badge.firm{background:var(--amber-bg);color:var(--amber)}
+  .ver{font-size:11px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#5b6067;background:#f3f3ef;border:1px solid #e9e9e3;padding:1.5px 6px;border-radius:6px}
+  .new{display:inline-flex;align-items:center;gap:3px;font-size:10.5px;font-weight:750;padding:2.5px 6px;border-radius:6px;background:var(--green-bg);color:var(--green)}
+  .t{font-size:16px;line-height:1.5;font-weight:650;letter-spacing:-.005em;margin:7px 0 0;word-break:break-word}
+  .t a{color:var(--ink);text-decoration:none;transition:color .15s}
+  .t a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px}
+  .ex{font-size:13px;line-height:1.68;color:#6d727a;margin:5px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;word-break:break-word}
+  .full{display:none;margin-top:9px;padding:12px 14px;background:#fafaf7;border:1px solid var(--line2);border-radius:10px;font-size:13px;line-height:1.78;color:#3d4148;white-space:pre-wrap;word-break:break-word}
+  .item.open .full{display:block}
+  .item.open .ex{display:none}
+  .item.open{background:#fdfdfb}
+  .foot{display:flex;align-items:center;gap:8px 10px;flex-wrap:wrap;margin-top:10px}
+  .models{display:flex;gap:5px;flex-wrap:wrap;min-width:0}
+  .model{font-size:11px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#5b6067;background:#f3f3ef;padding:1.5px 6px;border-radius:5px;white-space:nowrap}
+  .model.more{background:none;border:1px dashed #dcdcd4;color:var(--muted)}
+  .acts{margin-left:auto;display:flex;align-items:center;gap:14px;flex:none}
+  .act{border:0;background:none;padding:0;font-size:12px;font-weight:650;color:var(--blue);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:3px;white-space:nowrap}
+  .act:hover{text-decoration:underline;text-underline-offset:3px}
+  .act.ghost{color:#8a8f97;font-weight:600}
+  .act.ghost:hover{color:var(--ink2)}
+  .empty{padding:60px 20px;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:16px;margin-top:24px}
+  .empty p{margin:0 0 14px;color:var(--muted);font-size:13.5px}
+  .more-box{display:flex;flex-direction:column;align-items:center;gap:8px;padding:24px 0 8px}
+  .more-box button{height:38px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink2);font-size:13px;font-weight:650;cursor:pointer;transition:.15s}
+  .more-box button:hover{border-color:#c9c9c1;background:#fbfbf9}
+  .more-box .rest{font-size:11.5px;color:var(--muted)}
+  footer{border-top:1px solid var(--line);padding:20px 0 40px;margin-top:16px}
+  footer p{margin:0;font-size:11.5px;color:#959aa2;line-height:1.8}
+  footer a{color:#7d838c}
+  footer code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;background:#eaeae5;padding:1px 4px;border-radius:4px;color:#6a6f77}
+
+  /* ---------- toast / modal ---------- */
+  .toast{position:fixed;left:50%;bottom:26px;z-index:90;transform:translate(-50%,16px);background:#15161a;color:#fff;padding:11px 17px;border-radius:12px;font-size:13px;font-weight:500;display:flex;align-items:center;gap:9px;opacity:0;pointer-events:none;transition:opacity .22s,transform .22s;box-shadow:0 16px 36px -12px rgba(0,0,0,.5);max-width:calc(100vw - 32px)}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .toast svg{flex:none}
+  .modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:18px}
+  .modal.show{display:flex}
+  .mask{position:absolute;inset:0;background:rgba(16,17,21,.52);backdrop-filter:blur(3px)}
+  .panel{position:relative;background:#fff;border-radius:18px;width:100%;max-width:560px;padding:26px 26px 22px;box-shadow:0 30px 70px -24px rgba(0,0,0,.55);max-height:88vh;overflow:auto}
+  .panel h2{font-size:18px;margin:0 0 8px;letter-spacing:-.01em}
+  .panel p{margin:0 0 14px;font-size:13.5px;color:#5c6169;line-height:1.75}
+  .panel ol{margin:0 0 16px;padding-left:20px;font-size:13.5px;color:#3d4148;line-height:1.9}
+  .panel code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;background:#f3f3ef;border:1px solid #e9e9e3;padding:1px 5px;border-radius:5px}
+  .panel .cmds{display:flex;flex-direction:column;gap:7px;margin:12px 0 18px}
+  .panel .cmd{display:flex;align-items:center;gap:8px;background:#fafaf7;border:1px solid var(--line2);border-radius:9px;padding:9px 11px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;color:#33373d;overflow-x:auto;white-space:nowrap}
+  .panel .cmd b{font-family:inherit;font-weight:700;color:var(--muted);font-size:11px;flex:none}
+  .panel .foot-btns{display:flex;gap:9px;flex-wrap:wrap;justify-content:flex-end}
+  .btn.sec{background:#fff;color:var(--ink);border-color:var(--line)}
+  .btn.sec:hover{background:#f7f7f4;box-shadow:none;border-color:#cfcfc7}
+  .btn.ghost{border-color:transparent;background:none;color:var(--muted);font-weight:600}
+  .btn.ghost:hover{background:#f4f4f0;color:var(--ink2);box-shadow:none}
+  .x{position:absolute;right:14px;top:14px;width:30px;height:30px;border:0;background:none;border-radius:8px;color:#9aa0a8;cursor:pointer;display:grid;place-items:center}
+  .x:hover{background:#f4f4f0;color:var(--ink)}
+  .note{background:#f7f8fb;border:1px solid #e6e9f2;border-radius:10px;padding:11px 13px;font-size:12.5px;color:#4b5260;line-height:1.7;margin:0 0 16px}
+  .way{border:1px solid var(--line);border-radius:12px;padding:13px 14px;margin:0 0 12px;background:#fcfcfa}
+  .way-h{font-size:13.5px;font-weight:700;color:var(--ink);margin-bottom:8px;display:flex;align-items:center;gap:8px;line-height:1.5}
+  .way .step{font-size:11px;font-weight:750;color:var(--blue);background:var(--blue-bg);padding:2px 7px;border-radius:6px;flex:none}
+  .way ol{margin:0 0 10px;padding-left:19px;font-size:13px;line-height:1.85;color:#3d4148}
+  .way .sub{margin:0 0 8px;font-size:12.5px;color:#6d727a;line-height:1.7}
+  .way .hint{color:#8a8f97;font-size:12px}
+  .way .cmds{margin:8px 0 0}
+  .way .cmd{gap:8px;padding:7px 8px 7px 11px}
+  .way .cmd .grow{flex:1;color:var(--muted);font-family:inherit;font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .way .cmd.link{text-decoration:none;color:var(--blue);font-size:12px;white-space:normal}
+  .way .cmd.link b{color:var(--blue);opacity:.65;font-size:11px}
+  .btn.sm{height:30px;padding:0 11px;font-size:12px;border-radius:8px;flex:none}
+  .bmk-row{font-size:12px;color:#6d727a;line-height:1.8;margin-top:10px}
+  .bmk{display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:7px;background:var(--blue);color:#fff;font-size:12px;font-weight:650;text-decoration:none;cursor:grab;vertical-align:middle;margin:0 2px}
+  .savebar{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:85;display:flex;align-items:center;gap:10px;background:#15161a;color:#fff;padding:9px 10px 9px 16px;border-radius:14px;box-shadow:0 18px 40px -14px rgba(0,0,0,.55);font-size:13px;max-width:calc(100vw - 20px)}
+  .savebar[hidden]{display:none}
+  .savebar .btn{height:34px;padding:0 14px;font-size:13px;background:#fff;color:#15161a;border-color:transparent;flex:none}
+  .savebar .btn:hover{background:#e9e9e4;box-shadow:none}
+  .sb-x{border:0;background:none;color:#9aa0a8;font-size:18px;line-height:1;cursor:pointer;padding:4px 6px;border-radius:6px;flex:none}
+  .sb-x:hover{background:rgba(255,255,255,.1);color:#fff}
+  body.has-savebar .toast{bottom:84px}
+  .code-box{margin-top:8px;font-size:12px;color:#6d727a}
+  .code-box summary{cursor:pointer;color:var(--blue);font-weight:650;outline:none;list-style:none}
+  .code-box summary::-webkit-details-marker{display:none}
+  .code-box summary::before{content:"▸ ";display:inline-block;transition:transform .15s}
+  .code-box[open] summary::before{transform:rotate(90deg)}
+  .code-box textarea{width:100%;height:190px;margin-top:8px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;line-height:1.5;border:1px solid var(--line);border-radius:8px;padding:8px;background:#fafaf7;color:#33373d;resize:vertical}
+  body.dragging::after{content:"松开鼠标，导入 JSON 数据";position:fixed;inset:0;z-index:95;background:rgba(43,63,158,.07);border:3px dashed var(--blue);display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700;color:var(--blue);pointer-events:none}
+
+  /* ---------- 手机在线版 ---------- */
+  .loading{position:fixed;inset:0;z-index:200;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:26px;text-align:center}
+  .loading[hidden]{display:none}
+  .loading .spin{width:30px;height:30px;border-radius:50%;border:3px solid #dcdcd4;border-top-color:var(--ink);animation:spin .9s linear infinite}
+  .loading p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.7}
+  .loading .btn{margin-top:4px}
+  .sync-bar{display:flex;align-items:center;gap:9px;margin:0 0 12px;padding:11px 13px;border-radius:12px;background:#f1f5ff;border:1px solid #d3dcf5;color:#27397c;font-size:12.5px;font-weight:600;line-height:1.5}
+  .sync-bar[hidden]{display:none}
+  .sync-bar .spin{width:15px;height:15px;border-radius:50%;border:2px solid #b9c6ee;border-top-color:var(--blue);animation:spin .9s linear infinite;flex:none}
+  .sync-bar .el{color:#5b6b9e;font-weight:650;font-variant-numeric:tabular-nums;margin-left:auto;flex:none}
+
+  @media (max-width:860px){
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .stat .v{font-size:26px}
+  }
+  @media (max-width:680px){
+    :root{--hdr:62px}
+    .wrap{padding:0 14px}
+    .updated{display:none}
+    .eyebrow{display:none}
+    .brand{gap:9px}
+    h1{font-size:16px;margin:0}
+    .mark{width:30px;height:30px;font-size:14px;border-radius:8px}
+    .top-right{gap:8px}
+    .pill{padding:0 9px;gap:5px}
+    .pill #statusText{display:none}
+    .pill #statusShort{display:inline}
+    .btn{padding:0 12px;font-size:13px;height:36px}
+    .hero{padding:16px 0 2px}
+    .stat{padding:12px 13px}
+    .stat .v{font-size:23px}
+    .stat .v.date{font-size:18px}
+    .bar{position:static}
+    .bar-in{gap:8px}
+    .bar-top{margin-bottom:0}
+    .tabs{order:1;width:100%;justify-content:space-between}
+    .tab{flex:1;justify-content:center}
+    .bar .count{display:none}
+    .bar-filters .search{order:2;flex:1 1 0;min-width:0}
+    .recent-chip{order:2;flex:none}
+    .cat-box{order:3;flex:1 1 100%}
+    .cat-box .dd{flex:1;min-width:0}
+    .cat-btn{width:100%;max-width:none;min-width:0}
+    .sel{order:3;flex:1 1 0}
+    .model-dd{order:3;flex:1 1 0;min-width:0}
+    .model-btn{width:100%;max-width:none;min-width:0}
+    #newChip{order:5}
+    .recent-alert{flex-wrap:wrap;gap:8px;padding:11px 12px}
+    .ra-txt{flex:1 1 100%}
+    .ra-btn{flex:1}
+    .item{grid-template-columns:1fr;gap:0;padding:14px 14px 13px}
+    .date{display:flex;align-items:center;gap:7px;margin-bottom:6px;padding-top:0}
+    .date .md{font-size:12px;font-weight:650;color:var(--muted)}
+    .date .hm{font-size:11px;margin-top:0}
+    .date .yr{display:none}
+    .t{font-size:15px;margin-top:6px}
+    .acts{gap:12px}
+    .panel{padding:22px 18px 18px}
+    .fw-open{order:4;margin-left:auto}
+    .fw-panel{padding:18px 14px 0;max-height:92vh}
+    .fw-body{margin:0 -14px;padding:0 14px 16px}
+    .fw-row{grid-template-columns:minmax(0,1fr) 136px;row-gap:2px;padding:8px 11px}
+    .fw-row .d{grid-column:1;font-size:11px}
+    .fw-row .go{display:none}
+    .fw-pick-panel{position:fixed;left:12px;right:12px;top:auto;bottom:12px;width:auto;max-width:none;max-height:78vh;z-index:120;border-radius:16px}
+    .fw-pick-panel .mp-list{max-height:40vh}
+    .dd-panel{position:fixed;left:12px;right:12px;top:auto;bottom:12px;width:auto;max-width:none;max-height:78vh;z-index:80;border-radius:16px}
+    .dd-list{max-height:44vh}
+    .mp-list{max-height:36vh}
+    body.has-panel .toast{top:72px;bottom:auto;transform:translate(-50%,-12px)}
+    body.has-panel .toast.show{transform:translate(-50%,0)}
+    #newChip{order:6;flex:1 1 100%;justify-content:center}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation-duration:.001ms !important;transition-duration:.001ms !important}
+  }
+</style>
+</head>
+<body>
+
+<div class="loading" id="loading" hidden>
+  <div class="spin"></div>
+  <p id="loadingTxt">正在加载数据…</p>
+  <button class="btn sec" id="loadingRetry" type="button" hidden>重新加载</button>
+</div>
+
+<header class="top">
+  <div class="wrap top-in">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">S</div>
+      <div class="txt">
+        <div class="eyebrow">Sony China · Service &amp; Support</div>
+        <h1>最新发布</h1>
+      </div>
+    </div>
+    <div class="top-right">
+      <div class="updated">数据更新时间<b id="updatedAt">—</b></div>
+      <button class="pill" id="statusPill" title="点击查看数据更新时间">
+        <span class="dot"></span><span id="statusText">已是最新</span><span id="statusShort">在线</span>
+      </button>
+      <button class="btn" id="refreshBtn">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+        <span id="refreshText">一键更新</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap hero">
+  <div class="sync-bar" id="syncBar" hidden>
+    <span class="spin"></span>
+    <span id="syncTxt">正在更新…</span>
+    <span class="el" id="syncEl"></span>
+  </div>
+  <div class="stats">
+    <div class="stat"><div class="k">全部发布</div><div class="v num" id="sAll">—</div></div>
+    <div class="stat"><div class="k">通知与公告</div><div class="v num" id="sAnn">—</div></div>
+    <div class="stat"><div class="k">固件下载</div><div class="v num" id="sFirm">—</div></div>
+    <div class="stat"><div class="k">最新一条发布</div><div class="v date num" id="sLatest">—</div></div>
+  </div>
+  <div class="recent-alert" id="recentAlert" hidden>
+    <span class="ra-dot" aria-hidden="true"></span>
+    <div class="ra-txt">
+      <b id="recentTitle">最近 30 天有更新</b>
+      <span id="recentSub"></span>
+    </div>
+    <button class="ra-btn" id="recentBtn" type="button">只看近 30 天</button>
+  </div>
+</div>
+
+<div class="bar">
+  <div class="wrap bar-in bar-top">
+    <div class="tabs" id="tabs">
+      <button class="tab active" data-k="all">全部 <i id="nAll">0</i></button>
+      <button class="tab" data-k="ann">通知与公告 <i id="nAnn">0</i></button>
+      <button class="tab" data-k="firm">固件下载 <i id="nFirm">0</i></button>
+    </div>
+    <div class="count" id="count">—</div>
+    <button class="fw-open" id="fwOpen" type="button" title="按型号查看最新固件版本号与更新日期">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
+      <span>固件版本速查</span>
+    </button>
+  </div>
+  <div class="wrap bar-in bar-filters">
+    <div class="cat-box">
+      <div class="dd" id="catDD">
+        <button class="sel dd-btn cat-btn" id="catBtn" type="button" aria-haspopup="true" aria-expanded="false" title="全部品类">
+          <span class="dd-txt" id="catBtnTxt">全部品类</span>
+        </button>
+        <div class="dd-panel" id="catPanel" hidden>
+          <div class="dd-head"><span>按大品类筛选（可多选）</span><button class="link-btn" id="catClear" type="button">清除</button></div>
+          <div class="dd-list" id="catList"></div>
+          <div class="dd-foot"><span class="dd-hint">小品类仅作说明，勾选大品类即可筛选</span><button class="btn sm" id="catDone" type="button">完成</button></div>
+        </div>
+      </div>
+      <button class="star-btn" id="defaultCat" type="button" hidden></button>
+    </div>
+    <div class="dd model-dd" id="modelDD">
+      <button class="sel dd-btn model-btn" id="modelBtn" type="button" aria-haspopup="true" aria-expanded="false" disabled>
+        <span class="dd-txt" id="modelBtnTxt">先选品类，再选机型</span>
+      </button>
+      <div class="dd-panel" id="modelPanel" hidden>
+        <div class="mp-search" id="modelQWrap">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.2-4.2"/></svg>
+          <input id="modelQ" type="search" placeholder="搜索型号，例如 A7M4、WH-1000XM5" autocomplete="off" spellcheck="false">
+          <button class="clr" id="modelQClr" type="button" title="清空搜索" aria-label="清空搜索"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+        </div>
+        <div class="mp-bar">
+          <label class="mp-all"><input type="checkbox" id="modelAll"> 全选当前结果</label>
+          <span class="mp-picked" id="modelPicked">未选择</span>
+        </div>
+        <div class="dd-list mp-list" id="modelList"></div>
+        <div class="mp-foot">
+          <button class="mp-add" id="modelAdd" type="button" title="把当前勾选的型号加入筛选条件，并清空搜索框，方便继续搜索其他型号">将当前所选内容添加到筛选器</button>
+          <div class="mp-acts">
+            <button class="btn ghost sm" id="modelClear" type="button">清除</button>
+            <button class="btn sec sm" id="modelCancel" type="button">取消</button>
+            <button class="btn sm" id="modelOk" type="button">确定</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <select class="sel" id="year" aria-label="按年份筛选"></select>
+    <div class="search" id="searchWrap">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.2-4.2"/></svg>
+      <input id="q" type="search" placeholder="搜索标题、机型、版本号…" autocomplete="off" spellcheck="false">
+      <button class="clr" id="clr" title="清空" aria-label="清空搜索">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <button class="chip recent-chip" id="recentChip" type="button">近30天 <i id="nRecent">0</i></button>
+    <button class="chip" id="newChip" type="button"><span id="newChipTxt">本次新增 0 条</span></button>
+  </div>
+</div>
+
+<main class="wrap">
+  <div id="list"></div>
+  <div class="more-box" id="more" hidden>
+    <button id="moreBtn">加载更多</button>
+    <div class="rest" id="moreRest"></div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>
+      数据来源：索尼（中国）服务与支持官网 <a href="https://service.sony.com.cn/index.html" target="_blank" rel="noopener">service.sony.com.cn</a>「最新发布」及公告 / 固件下载列表接口。每条记录均附官网原文链接，点击标题或「官网原文」即可跳转。<br>
+      本页为个人整理的非官方页面，内容以官网为准。<br>
+      数据由 GitHub Actions 定时从索尼官网同步（默认每 2 小时一次）；点右上角「一键更新」会立即拉取最新同步的数据，新增条目会标注「本次新增」。没有网络时仍可查看上次同步的数据。<br>
+      在浏览器菜单里选择「添加到主屏幕」，可以像 App 一样从桌面直接打开。<br>
+      品类按大品类筛选（可多选），小品类仅作说明；默认品类和速查里筛选的型号保存在本机浏览器，近 30 天提醒按打开页面的日期动态计算。
+    </p>
+  </div>
+</footer>
+
+<div class="toast" id="toast"><span id="toastTxt"></span></div>
+
+<div class="modal" id="fwModal" role="dialog" aria-modal="true" aria-labelledby="fwTitle">
+  <div class="mask" data-fw-close></div>
+  <div class="panel fw-panel">
+    <button class="x" data-fw-close aria-label="关闭">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <h2 id="fwTitle">固件版本速查</h2>
+    <p class="fw-sub" id="fwSub">—</p>
+    <div class="fw-tools">
+      <div class="search" id="fwSearchWrap">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.2-4.2"/></svg>
+        <input id="fwQ" type="search" placeholder="搜索型号或版本号，如 A7M4" autocomplete="off" spellcheck="false">
+        <button class="clr" id="fwClr" title="清空" aria-label="清空搜索">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <button class="fw-pick" id="fwPick" type="button" aria-haspopup="true" aria-expanded="false" title="只显示指定的型号，筛选结果保存在本机浏览器，下次打开继续生效">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+        <span id="fwPickTxt">筛选型号</span>
+      </button>
+      <div class="fw-pick-panel" id="fwPickPanel" hidden>
+        <div class="mp-search" id="fwPickQWrap">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.2-4.2"/></svg>
+          <input id="fwPickQ" type="search" placeholder="搜索型号，例如 A7M4、KD-75X9000H" autocomplete="off" spellcheck="false">
+          <button class="clr" id="fwPickClr" type="button" title="清空搜索" aria-label="清空搜索"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+        </div>
+        <div class="mp-bar">
+          <label class="mp-all"><input type="checkbox" id="fwPickAll"> 全选当前结果</label>
+          <span class="mp-picked" id="fwPickPicked">未选择</span>
+        </div>
+        <div class="dd-list mp-list" id="fwPickList"></div>
+        <div class="mp-foot">
+          <button class="mp-add" id="fwPickAdd" type="button" title="把当前勾选的型号加入筛选，并清空搜索框，方便继续搜索其他型号">将当前所选内容添加到筛选器</button>
+          <div class="mp-acts">
+            <button class="btn" id="fwPickOk" type="button">确定</button>
+            <button class="btn ghost" id="fwPickClear" type="button">清除</button>
+            <button class="btn ghost" id="fwPickCancel" type="button">取消</button>
+          </div>
+        </div>
+      </div>
+      <button class="fw-sort" id="fwSort" type="button" title="切换排序方式">按更新日期 ↓</button>
+      <div class="fw-cats" id="fwCats"></div>
+    </div>
+    <div class="fw-body" id="fwBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+  var PAGE = 30;
+
+  var snap = {items: [], updatedAt: ''};
+  var state = {
+    items: snap.items || [],
+    updatedAt: snap.updatedAt || '',
+    filter: 'all',
+    year: 'all',
+    q: '',
+    groups: [],
+    models: [],
+    recentOnly: false,
+    defaultGroups: [],
+    newOnly: false,
+    newIds: new Set(),
+    limit: PAGE
+  };
+
+  var $ = function(id){ return document.getElementById(id); };
+  var esc = function(s){
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  };
+  var pad = function(n){ return n < 10 ? '0' + n : '' + n; };
+
+  /* ---------------- 品类 / 机型 / 近30天 ---------------- */
+  // 品类 key 来自索尼官网产品路径：一级|二级（官网原文）
+  var CAT_GROUPS = [
+    {name:'电视及影音', cats:[
+      ['tv|液晶电视','液晶电视'],
+      ['tv|OLED电视','OLED电视'],
+      ['tv|Blue-ray-discDVD播放器','蓝光/DVD播放器'],
+      ['tv|INZONE显示器','INZONE 显示器']
+    ]},
+    {name:'家庭音频', cats:[
+      ['audio|家庭音频系统','家庭音频系统'],
+      ['audio|Blu-rayDVD家庭影音系统','蓝光家庭影音系统'],
+      ['audio|迷你音响组合','迷你音响组合'],
+      ['audio|功率放大器','功率放大器']
+    ]},
+    {name:'个人音频', cats:[
+      ['pa|耳机','耳机'],
+      ['pa|Mp4Mp3播放器','MP4/MP3 播放器'],
+      ['pa|无线扬声器','无线扬声器'],
+      ['pa|数码录音笔','数码录音笔'],
+      ['pa|配件','配件'],
+      ['pa|耳机功率放大器','耳机功率放大器']
+    ]},
+    {name:'数码影像', cats:[
+      ['di|数码微单相机','数码微单相机'],
+      ['di|镜头','镜头'],
+      ['di|数码相机','数码相机'],
+      ['di|4K数码摄像机','4K 数码摄像机'],
+      ['di|高清数码摄像机','高清数码摄像机'],
+      ['di|数码单反单电相机','数码单反/单电相机'],
+      ['di|可更换镜头摄像机','可更换镜头摄像机'],
+      ['di|闪光灯','闪光灯'],
+      ['di|专业摄像机','专业摄像机'],
+      ['di|配件','配件'],
+      ['di|数码相框照片打印机','数码相框/照片打印机'],
+      ['di|博乐客','博乐客']
+    ]},
+    {name:'专业影像', cats:[
+      ['psc|摄像摄录一体机','摄像摄录一体机'],
+      ['psc|监视显示器','监视显示器'],
+      ['psc|广播和制作','广播和制作'],
+      ['psc|专业音频','专业音频'],
+      ['psc|配件','配件'],
+      ['psc|其他','其他']
+    ]},
+    {name:'手机', cats:[
+      ['Xperia|mobile','Xperia 手机']
+    ]},
+    {name:'其他', cats:[
+      ['other|教育机器人','教育机器人'],
+      ['other|EDMC','EDMC'],
+      ['other|未分类','未分类公告']
+    ]}
+  ];
+  var CAT_LABEL = {};
+  var CAT_GROUP = {};
+  CAT_GROUPS.forEach(function(g){
+    g.cats.forEach(function(c){ CAT_LABEL[c[0]] = c[1]; CAT_GROUP[c[0]] = g.name; });
+  });
+  function catLabel(k){
+    if (!k) return '';
+    return CAT_LABEL[k] || (k.indexOf('|') >= 0 ? k.split('|').slice(1).join('|') : k);
+  }
+  function groupOf(k){
+    return CAT_GROUP[k] || '其他';
+  }
+  function parseTime(t){
+    var m = String(t || '').match(/^(\d{4})-(\d{2})-(\d{2})(?:[ T](\d{2}):(\d{2}))?/);
+    if (!m) return null;
+    return new Date(+m[1], +m[2] - 1, +m[3], +(m[4] || 0), +(m[5] || 0));
+  }
+  function recentStart(){
+    var d = new Date();
+    d.setHours(0, 0, 0, 0);
+    d.setDate(d.getDate() - 29);
+    return d;
+  }
+  function isRecent(it){
+    var d = parseTime(it.time);
+    return !!d && d >= recentStart();
+  }
+  // 大品类多选：groups 为空表示全部品类
+  function matchGroups(it, groups){
+    if (!groups || !groups.length) return true;
+    var cs = it.cats || [];
+    for (var i = 0; i < cs.length; i++) {
+      if (groups.indexOf(groupOf(cs[i])) >= 0) return true;
+    }
+    return false;
+  }
+  var LS_KEY = 'sony_default_groups_v1';
+  var LS_OLD = 'sony_default_cat_v1';
+  function readDefaultGroups(){
+    try {
+      var raw = localStorage.getItem(LS_KEY);
+      if (raw) {
+        var arr = JSON.parse(raw);
+        if (Array.isArray(arr)) {
+          return arr.filter(function(g){ return typeof g === 'string' && g; });
+        }
+      }
+      // 兼容旧版：单个小品类 key -> 映射到所属大品类
+      var old = localStorage.getItem(LS_OLD);
+      if (old && old !== 'all') return [groupOf(old)];
+    } catch (e) {}
+    return [];
+  }
+  function writeDefaultGroups(arr){
+    try {
+      if (arr && arr.length) localStorage.setItem(LS_KEY, JSON.stringify(arr));
+      else localStorage.removeItem(LS_KEY);
+      localStorage.removeItem(LS_OLD);
+      return true;
+    } catch (e) { return false; }
+  }
+  function sameGroups(a, b){
+    if (!a || !b || a.length !== b.length) return false;
+    var x = a.slice().sort(), y = b.slice().sort();
+    for (var i = 0; i < x.length; i++) { if (x[i] !== y[i]) return false; }
+    return true;
+  }
+
+  // 列表摘要：跳过“尊敬的用户：”这类寒暄行，保留实质内容
+  function summaryOf(c){
+    if (!c) return '';
+    var lines = c.split('\n').map(function(x){ return x.trim(); }).filter(Boolean);
+    var keep = lines.filter(function(l){
+      return l.length > 14 && !/^(尊敬的用户|亲爱的用户|您好|非常感谢您|感谢您|感谢广大)/.test(l);
+    });
+    return (keep.length ? keep : lines).join(' ');
+  }
+
+  function fmtTime(t){
+    if (!t) return '—';
+    var s = String(t).trim();
+    var m = s.match(/^(\d{4})-(\d{2})-(\d{2})(?:[ T](\d{2}):(\d{2}))?/);
+    if (!m) return s;
+    return m[1] + '-' + m[2] + '-' + m[3] + (m[4] ? ' ' + m[4] + ':' + m[5] : '');
+  }
+  function fmtNow(){
+    var d = new Date();
+    return d.getFullYear() + '-' + pad(d.getMonth()+1) + '-' + pad(d.getDate()) + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+  }
+
+  /* ---------------- 统计 / 头部 ---------------- */
+  function renderHead(){
+    var items = state.items;
+    var ann = 0, firm = 0;
+    items.forEach(function(it){ it.kind === 'ann' ? ann++ : firm++; });
+    $('sAll').innerHTML = items.length + '<small>条</small>';
+    $('sAnn').innerHTML = ann + '<small>条</small>';
+    $('sFirm').innerHTML = firm + '<small>条</small>';
+    var newest = items.length ? items[0] : null;
+    if (newest) {
+      var d = (newest.time || '').slice(0, 10);
+      $('sLatest').innerHTML = esc(d.slice(5)) + '<small>' + esc(d.slice(0, 4)) + ' 年 · ' + (newest.kind === 'ann' ? '公告' : '固件') + '</small>';
+    }
+    $('updatedAt').textContent = fmtTime(state.updatedAt) || '—';
+    $('nAll').textContent = items.length;
+    $('nAnn').textContent = ann;
+    $('nFirm').textContent = firm;
+    document.title = '索尼 最新发布 · 全部 ' + items.length + ' 条更新汇总';
+  }
+
+  function renderYears(){
+    var counts = {};
+    state.items.forEach(function(it){
+      var y = (it.time || '').slice(0, 4);
+      if (!y) return;
+      counts[y] = (counts[y] || 0) + 1;
+    });
+    var ys = Object.keys(counts).sort().reverse();
+    if (state.year !== 'all' && !counts[state.year]) state.year = 'all';
+    var html = '<option value="all">全部年份（' + state.items.length + '）</option>';
+    ys.forEach(function(y){
+      html += '<option value="' + y + '"' + (state.year === y ? ' selected' : '') + '>' + y + ' 年（' + counts[y] + '）</option>';
+    });
+    $('year').innerHTML = html;
+  }
+
+  function catCounts(){
+    var c = {};
+    state.items.forEach(function(it){
+      (it.cats || []).forEach(function(k){ c[k] = (c[k] || 0) + 1; });
+    });
+    return c;
+  }
+  function groupCounts(){
+    var c = {};
+    state.items.forEach(function(it){
+      var seen = {};
+      (it.cats || []).forEach(function(k){
+        var g = groupOf(k);
+        if (!seen[g]) { seen[g] = 1; c[g] = (c[g] || 0) + 1; }
+      });
+    });
+    return c;
+  }
+
+  function renderCats(){
+    var counts = catCounts();
+    var gcounts = groupCounts();
+    state.groups = state.groups.filter(function(g){ return gcounts[g]; });
+    var html = '';
+    CAT_GROUPS.forEach(function(g){
+      var n = gcounts[g.name] || 0;
+      var subs = '';
+      g.cats.forEach(function(c){
+        var cn = counts[c[0]] || 0;
+        if (!cn) return;
+        subs += '<span class="sub-cat">' + esc(c[1]) + '<i>' + cn + '</i></span>';
+      });
+      if (!n && !subs) return;
+      var on = state.groups.indexOf(g.name) >= 0;
+      html += '<div class="cat-grp">' +
+        '<label class="cat-row"><input type="checkbox" data-g="' + esc(g.name) + '"' + (on ? ' checked' : '') + '>' +
+        '<span class="cat-name">' + esc(g.name) + '</span><span class="cat-n">' + n + '</span></label>' +
+        (subs ? '<div class="cat-subs">' + subs + '</div>' : '') +
+      '</div>';
+    });
+    $('catList').innerHTML = html || '<div class="mp-empty">暂无品类数据</div>';
+    updateCatBtn();
+  }
+
+  function updateCatBtn(){
+    var n = state.groups.length;
+    var txt;
+    if (!n) {
+      txt = '全部品类（' + state.items.length + '）';
+    } else if (n === 1) {
+      var gcounts = groupCounts();
+      txt = state.groups[0] + '（' + (gcounts[state.groups[0]] || 0) + '）';
+    } else {
+      var total = state.items.filter(function(it){ return matchGroups(it, state.groups); }).length;
+      txt = '已选 ' + n + ' 个品类（' + total + '）';
+    }
+    $('catBtnTxt').textContent = txt;
+    $('catBtn').title = n ? '已选：' + state.groups.join('、') : '全部品类';
+  }
+
+  /* 机型筛选器：搜索 + 多选 + 将当前所选内容添加到筛选器（参考 Excel 筛选器） */
+  var modelDraft = new Set();
+  var modelQ = '';
+  var modelVisibleCache = [];
+  function modelScopeItems(){
+    return state.items.filter(function(it){ return matchGroups(it, state.groups); });
+  }
+  function modelCounts(){
+    var c = {};
+    modelScopeItems().forEach(function(it){
+      (it.models || []).forEach(function(m){ c[m] = (c[m] || 0) + 1; });
+    });
+    return c;
+  }
+  function modelListAll(){
+    var counts = modelCounts();
+    return Object.keys(counts).sort(function(a, b){
+      return a.localeCompare(b, 'zh-Hans-CN', {numeric: true});
+    }).map(function(k){ return {m: k, n: counts[k]}; });
+  }
+  function modelVisible(){
+    var q = modelQ.trim().toLowerCase();
+    return modelListAll().filter(function(x){
+      return !q || x.m.toLowerCase().indexOf(q) >= 0;
+    });
+  }
+  function renderModels(){
+    var btn = $('modelBtn');
+    if (!state.groups.length) {
+      $('modelBtnTxt').textContent = '先选品类，再选机型';
+      btn.disabled = true;
+      btn.title = '先选择大品类，再按适用机型筛选';
+      state.models = [];
+      modelDraft = new Set();
+      $('modelPanel').hidden = true;
+      btn.setAttribute('aria-expanded', 'false');
+      return;
+    }
+    btn.disabled = false;
+    var list = modelListAll();
+    var valid = {};
+    list.forEach(function(x){ valid[x.m] = 1; });
+    state.models = state.models.filter(function(m){ return valid[m]; });
+    if (!state.models.length) {
+      $('modelBtnTxt').textContent = '全部机型（' + list.length + '）';
+      btn.title = '全部机型（' + list.length + '）';
+    } else {
+      $('modelBtnTxt').textContent = '已选 ' + state.models.length + ' 个机型';
+      btn.title = '已选：' + state.models.join('、');
+    }
+    renderModelPanel();
+  }
+  function renderModelPanel(keepScroll){
+    var box = $('modelList');
+    var st = box.scrollTop;
+    var keys = modelVisible();
+    var html = '';
+    keys.forEach(function(x){
+      var on = modelDraft.has(x.m);
+      html += '<label class="mp-item"><input type="checkbox" data-m="' + esc(x.m) + '"' + (on ? ' checked' : '') + '>' +
+        '<span class="mp-name">' + esc(x.m) + '</span><span class="mp-n">' + x.n + '</span></label>';
+    });
+    var q = modelQ.trim();
+    box.innerHTML = html || '<div class="mp-empty">' + (q ? '没有匹配「' + esc(q) + '」的机型' : '当前品类下没有机型数据') + '</div>';
+    box.scrollTop = keepScroll ? st : 0;
+    modelVisibleCache = keys;
+    syncModelMeta(keys);
+  }
+  function syncModelMeta(keys){
+    if (keys === undefined) keys = modelVisibleCache;
+    var all = keys.length > 0, some = false;
+    for (var i = 0; i < keys.length; i++) {
+      if (!modelDraft.has(keys[i].m)) all = false; else some = true;
+    }
+    var allBox = $('modelAll');
+    allBox.checked = all;
+    allBox.indeterminate = !all && some;
+    allBox.disabled = !keys.length;
+    var pickedArr = Array.from(modelDraft);
+    var pickedTxt = pickedArr.length
+      ? '已选：' + pickedArr.slice(0, 2).join('、') + (pickedArr.length > 2 ? ' 等 ' + pickedArr.length + ' 个' : '')
+      : '未选择';
+    $('modelPicked').textContent = pickedTxt;
+    $('modelPicked').title = pickedArr.length ? pickedArr.join('、') : '';
+  }
+
+  function scopeItems(){
+    return state.items.filter(function(it){
+      if (!matchGroups(it, state.groups)) return false;
+      if (state.filter !== 'all' && it.kind !== state.filter) return false;
+      if (state.year !== 'all' && (it.time || '').slice(0, 4) !== state.year) return false;
+      return true;
+    });
+  }
+
+  function renderRecent(){
+    var scope = scopeItems();
+    var recent = scope.filter(isRecent);
+    var n = recent.length;
+    $('nRecent').textContent = n;
+    var box = $('recentAlert');
+    if (!n) {
+      box.hidden = true;
+      return;
+    }
+    box.hidden = false;
+    var name = state.groups.length === 1
+      ? state.groups[0]
+      : (state.groups.length ? state.groups.length + ' 个品类' : '全部品类');
+    var isDef = state.groups.length && state.defaultGroups.length && sameGroups(state.defaultGroups, state.groups);
+    var lead = isDef ? '你关注的「' + name + '」' : '「' + name + '」';
+    $('recentTitle').textContent = lead + '最近 30 天有 ' + n + ' 条更新';
+    var latest = recent[0];
+    $('recentSub').textContent = '最新：' + (latest.time || '').slice(5, 10) + ' ' + (latest.title || '');
+    $('recentBtn').textContent = state.recentOnly ? '显示全部' : '只看近 30 天';
+    $('recentBtn').classList.toggle('on', state.recentOnly);
+  }
+
+  function updateDefaultBtn(){
+    var btn = $('defaultCat');
+    if (!state.groups.length) {
+      if (state.defaultGroups.length) {
+        btn.hidden = false;
+        btn.textContent = '取消默认';
+        btn.classList.add('is-default');
+      } else {
+        btn.hidden = true;
+      }
+      return;
+    }
+    btn.hidden = false;
+    if (state.defaultGroups.length && sameGroups(state.defaultGroups, state.groups)) {
+      btn.textContent = '★ 默认品类';
+      btn.classList.add('is-default');
+    } else {
+      btn.textContent = '☆ 设为默认';
+      btn.classList.remove('is-default');
+    }
+  }
+
+  /* ---------------- 筛选 ---------------- */
+  function filtered(){
+    var q = state.q.trim().toLowerCase();
+    return state.items.filter(function(it){
+      if (state.filter !== 'all' && it.kind !== state.filter) return false;
+      if (!matchGroups(it, state.groups)) return false;
+      if (state.models.length) {
+        var ms = it.models || [], hit = false;
+        for (var i = 0; i < ms.length; i++) {
+          if (state.models.indexOf(ms[i]) >= 0) { hit = true; break; }
+        }
+        if (!hit) return false;
+      }
+      if (state.recentOnly && !isRecent(it)) return false;
+      if (state.year !== 'all' && (it.time || '').slice(0, 4) !== state.year) return false;
+      if (state.newOnly && !state.newIds.has(it.id)) return false;
+      if (q) {
+        var hay = (it.title || '') + ' ' + (it.models || []).join(' ') + ' ' + (it.ver || '') + ' ' + (it.content || '');
+        if (hay.toLowerCase().indexOf(q) === -1) return false;
+      }
+      return true;
+    });
+  }
+
+  /* ---------------- 列表 ---------------- */
+  function itemHTML(it, showYear){
+    var d = it.time || '';
+    var date = d.slice(0, 10), hm = d.slice(11, 16);
+    var isNew = state.newIds.has(it.id);
+    var recent = isRecent(it);
+    var models = it.models || [];
+    var shown = models.slice(0, 4);
+    var rest = models.length - shown.length;
+    var content = it.content || '';
+    var summary = summaryOf(content);
+    var long = content.length > 90;
+    var badge = it.kind === 'ann' ? '<span class="badge ann">通知与公告</span>' : '<span class="badge firm">固件下载</span>';
+    var ver = it.ver ? '<span class="ver">Ver ' + esc(it.ver) + '</span>' : '';
+    var newTag = isNew ? '<span class="new">本次新增</span>' : '';
+    var recentTag = recent ? '<span class="recent-tag">近30天</span>' : '';
+
+    var mHtml = '';
+    if (shown.length) {
+      mHtml = '<div class="models">' + shown.map(function(m){ return '<span class="model">' + esc(m) + '</span>'; }).join('') +
+        (rest > 0 ? '<span class="model more">+' + rest + '</span>' : '') + '</div>';
+    }
+
+    var acts = '';
+    if (long) acts += '<button class="act js-toggle" type="button">展开更新内容</button>';
+    acts += '<a class="act ghost" href="' + esc(it.url) + '" target="_blank" rel="noopener">官网原文 ↗</a>';
+    if (it.ext) acts += '<a class="act ghost" href="' + esc(it.ext) + '" target="_blank" rel="noopener">厂商页面 ↗</a>';
+
+    return '<article class="item' + (isNew ? ' flash' : '') + (recent ? ' recent' : '') + '" data-id="' + esc(it.id) + '">' +
+      '<div class="date">' +
+        '<div class="md">' + esc(date.slice(5) || '—') + '</div>' +
+        '<div class="hm">' + esc(hm) + '</div>' +
+        '<div class="yr">' + esc(showYear ? date.slice(0, 4) : '') + '</div>' +
+      '</div>' +
+      '<div class="body">' +
+        '<div class="meta">' + badge + recentTag + ver + newTag + '</div>' +
+        '<h3 class="t"><a href="' + esc(it.url) + '" target="_blank" rel="noopener" title="' + esc(it.title) + '">' + esc(it.title) + '</a></h3>' +
+        (content ? '<p class="ex">' + esc(summary) + '</p>' : '<p class="ex" style="color:#a4a9b1">该条目官网未提供正文，请查看官网原文。</p>') +
+        (content ? '<div class="full">' + esc(content) + '</div>' : '') +
+        '<div class="foot">' + mHtml + '<div class="acts">' + acts + '</div></div>' +
+      '</div>' +
+    '</article>';
+  }
+
+  function renderList(){
+    var list = filtered();
+    var box = $('list');
+    var total = list.length;
+
+    $('count').textContent = total === state.items.length
+      ? '共 ' + total + ' 条'
+      : '筛出 ' + total + ' 条 / 共 ' + state.items.length + ' 条';
+
+    if (!total) {
+      box.innerHTML = '<div class="empty"><p>' + (state.q ? '没有匹配「' + esc(state.q) + '」的发布记录，换个关键词试试。' : '当前筛选条件下没有发布记录，可以换个品类或清除筛选。') + '</p>' +
+        '<button class="btn sec" type="button" id="resetBtn">清除筛选条件</button></div>';
+      $('more').hidden = true;
+      var rb = $('resetBtn');
+      if (rb) rb.addEventListener('click', resetFilters);
+      return;
+    }
+
+    var slice = list.slice(0, state.limit);
+    var yearTotals = {};
+    list.forEach(function(it){
+      var y = (it.time || '').slice(0, 4) || '未标注';
+      yearTotals[y] = (yearTotals[y] || 0) + 1;
+    });
+    var html = '';
+    var curYear = null, buf = [];
+    function flush(){
+      if (!buf.length) return;
+      html += '<section class="year"><div class="year-head"><span class="y">' + curYear + ' 年</span>' +
+        '<span class="c">' + (yearTotals[curYear] || buf.length) + ' 条</span><span class="ln"></span></div>' +
+        '<div class="list">' + buf.join('') + '</div></section>';
+      buf = [];
+    }
+    slice.forEach(function(it){
+      var y = (it.time || '').slice(0, 4) || '未标注';
+      if (y !== curYear) { flush(); curYear = y; }
+      buf.push(itemHTML(it, false));
+    });
+    flush();
+    box.innerHTML = html;
+
+    var left = total - slice.length;
+    if (left > 0) {
+      $('more').hidden = false;
+      $('moreBtn').textContent = '加载更多';
+      $('moreRest').textContent = '已显示 ' + slice.length + ' 条，还有 ' + left + ' 条';
+    } else {
+      $('more').hidden = total <= PAGE;
+      if (total > PAGE) {
+        $('moreBtn').hidden = true;
+        $('moreRest').textContent = '已显示全部 ' + total + ' 条';
+      }
+    }
+    if (total > PAGE && left > 0) $('moreBtn').hidden = false;
+  }
+
+  function resetFilters(){
+    var gcounts = groupCounts();
+    state.filter = 'all'; state.year = 'all'; state.q = ''; state.newOnly = false; state.limit = PAGE;
+    state.recentOnly = false;
+    state.groups = state.defaultGroups.filter(function(g){ return gcounts[g]; });
+    state.models = [];
+    modelQ = ''; $('modelQ').value = '';
+    $('q').value = ''; $('searchWrap').classList.remove('has');
+    $('newChip').classList.remove('on');
+    $('recentChip').classList.remove('on');
+    Array.prototype.forEach.call(document.querySelectorAll('.tab'), function(t){
+      t.classList.toggle('active', t.dataset.k === 'all');
+    });
+    $('year').value = 'all';
+    closePanels();
+    renderCats(); renderModels(); renderRecent(); updateDefaultBtn();
+    renderList();
+  }
+
+  /* ---------------- 交互 ---------------- */
+  $('tabs').addEventListener('click', function(e){
+    var t = e.target.closest('.tab');
+    if (!t) return;
+    state.filter = t.dataset.k;
+    state.limit = PAGE;
+    Array.prototype.forEach.call(this.querySelectorAll('.tab'), function(x){
+      x.classList.toggle('active', x === t);
+    });
+    renderRecent();
+    renderList();
+  });
+
+  var qTimer = null;
+  $('q').addEventListener('input', function(){
+    var v = this.value;
+    $('searchWrap').classList.toggle('has', !!v);
+    clearTimeout(qTimer);
+    qTimer = setTimeout(function(){
+      state.q = v; state.limit = PAGE; renderList();
+    }, 130);
+  });
+  $('clr').addEventListener('click', function(){
+    $('q').value = ''; $('searchWrap').classList.remove('has');
+    state.q = ''; state.limit = PAGE; renderList(); $('q').focus();
+  });
+
+  $('year').addEventListener('change', function(){
+    state.year = this.value; state.limit = PAGE; renderRecent(); renderList();
+  });
+
+  /* 下拉面板（大品类 / 机型） */
+  function syncPanelClass(){
+    var open = !$('catPanel').hidden || !$('modelPanel').hidden;
+    document.body.classList.toggle('has-panel', open);
+  }
+  function closePanels(except){
+    [['catBtn', 'catPanel'], ['modelBtn', 'modelPanel']].forEach(function(p){
+      if (p[0] === except) return;
+      $(p[1]).hidden = true;
+      $(p[0]).setAttribute('aria-expanded', 'false');
+    });
+    syncPanelClass();
+  }
+  function openPanel(btnId, panelId){
+    closePanels(btnId);
+    var p = $(panelId);
+    p.hidden = false;
+    p.style.left = ''; p.style.right = '';
+    $(btnId).setAttribute('aria-expanded', 'true');
+    syncPanelClass();
+    if (window.matchMedia && window.matchMedia('(max-width:680px)').matches) return;
+    var r = p.getBoundingClientRect();
+    if (r.right > window.innerWidth - 10) {
+      p.style.left = 'auto';
+      p.style.right = '0';
+    }
+  }
+  document.addEventListener('click', function(e){
+    if (e.target.closest && e.target.closest('.dd')) return;
+    closePanels();
+  });
+
+  $('catBtn').addEventListener('click', function(e){
+    e.stopPropagation();
+    if ($('catPanel').hidden) openPanel('catBtn', 'catPanel');
+    else closePanels();
+  });
+  $('catList').addEventListener('change', function(e){
+    var cb = e.target.closest('input[data-g]');
+    if (!cb) return;
+    var g = cb.getAttribute('data-g');
+    var i = state.groups.indexOf(g);
+    if (cb.checked) { if (i < 0) state.groups.push(g); }
+    else if (i >= 0) { state.groups.splice(i, 1); }
+    state.models = [];
+    state.limit = PAGE;
+    updateCatBtn();
+    renderModels(); renderRecent(); updateDefaultBtn(); renderList();
+  });
+  $('catClear').addEventListener('click', function(){
+    state.groups = [];
+    state.models = [];
+    state.limit = PAGE;
+    renderCats(); renderModels(); renderRecent(); updateDefaultBtn(); renderList();
+  });
+  $('catDone').addEventListener('click', function(){ closePanels(); });
+
+  $('modelBtn').addEventListener('click', function(e){
+    e.stopPropagation();
+    if (this.disabled) return;
+    if (!$('modelPanel').hidden) { closePanels(); return; }
+    modelDraft = new Set(state.models);
+    modelQ = '';
+    $('modelQ').value = '';
+    $('modelQWrap').classList.remove('has');
+    renderModelPanel();
+    openPanel('modelBtn', 'modelPanel');
+    setTimeout(function(){ try { $('modelQ').focus(); } catch (err) {} }, 30);
+  });
+  var mqTimer = null;
+  $('modelQ').addEventListener('input', function(){
+    var v = this.value;
+    $('modelQWrap').classList.toggle('has', !!v);
+    clearTimeout(mqTimer);
+    mqTimer = setTimeout(function(){
+      modelQ = v;
+      renderModelPanel();
+    }, 90);
+  });
+  $('modelQClr').addEventListener('click', function(){
+    $('modelQ').value = '';
+    $('modelQWrap').classList.remove('has');
+    modelQ = '';
+    renderModelPanel();
+    $('modelQ').focus();
+  });
+  $('modelList').addEventListener('change', function(e){
+    var cb = e.target.closest('input[data-m]');
+    if (!cb) return;
+    var m = cb.getAttribute('data-m');
+    if (cb.checked) modelDraft.add(m); else modelDraft.delete(m);
+    syncModelMeta();
+  });
+  $('modelAll').addEventListener('change', function(){
+    var keys = modelVisible();
+    if (this.checked) keys.forEach(function(x){ modelDraft.add(x.m); });
+    else keys.forEach(function(x){ modelDraft.delete(x.m); });
+    renderModelPanel(true);
+  });
+  $('modelAdd').addEventListener('click', function(){
+    if (!modelDraft.size) { toast('请先搜索并勾选要添加的型号', false); return; }
+    state.models = Array.from(modelDraft);
+    state.limit = PAGE;
+    modelQ = '';
+    $('modelQ').value = '';
+    $('modelQWrap').classList.remove('has');
+    renderModels();
+    renderRecent(); renderList();
+    $('modelQ').focus();
+    toast('筛选器已包含 ' + state.models.length + ' 个型号，可继续搜索添加', true);
+  });
+  $('modelOk').addEventListener('click', function(){
+    state.models = Array.from(modelDraft);
+    state.limit = PAGE;
+    closePanels();
+    renderModels(); renderRecent(); renderList();
+  });
+  $('modelCancel').addEventListener('click', function(){ closePanels(); });
+  $('modelClear').addEventListener('click', function(){
+    modelDraft = new Set();
+    state.models = [];
+    state.limit = PAGE;
+    modelQ = '';
+    $('modelQ').value = '';
+    closePanels();
+    renderModels(); renderRecent(); renderList();
+    toast('已清除机型筛选', true);
+  });
+
+  function toggleRecent(){
+    state.recentOnly = !state.recentOnly;
+    state.limit = PAGE;
+    $('recentChip').classList.toggle('on', state.recentOnly);
+    $('recentBtn').classList.toggle('on', state.recentOnly);
+    $('recentBtn').textContent = state.recentOnly ? '显示全部' : '只看近 30 天';
+    renderList();
+  }
+  $('recentChip').addEventListener('click', toggleRecent);
+  $('recentBtn').addEventListener('click', toggleRecent);
+
+  $('defaultCat').addEventListener('click', function(){
+    if (!state.groups.length) {
+      if (state.defaultGroups.length) {
+        state.defaultGroups = []; writeDefaultGroups([]);
+        updateDefaultBtn(); renderRecent(); toast('已取消默认品类', true);
+      }
+      return;
+    }
+    if (state.defaultGroups.length && sameGroups(state.defaultGroups, state.groups)) {
+      state.defaultGroups = []; writeDefaultGroups([]);
+      updateDefaultBtn(); renderRecent(); toast('已取消默认品类', true);
+      return;
+    }
+    if (!writeDefaultGroups(state.groups)) {
+      toast('浏览器禁用了本地存储，无法记住默认品类', false);
+      return;
+    }
+    state.defaultGroups = state.groups.slice();
+    updateDefaultBtn(); renderRecent();
+    toast('已设为默认品类：' + state.groups.join('、') + '（下次打开自动筛选）', true);
+  });
+
+  $('newChip').addEventListener('click', function(){
+    state.newOnly = !state.newOnly;
+    this.classList.toggle('on', state.newOnly);
+    state.limit = PAGE;
+    renderList();
+  });
+
+  $('moreBtn').addEventListener('click', function(){
+    state.limit += PAGE;
+    renderList();
+  });
+
+  $('list').addEventListener('click', function(e){
+    var btn = e.target.closest('.js-toggle');
+    if (!btn) return;
+    var item = btn.closest('.item');
+    var open = item.classList.toggle('open');
+    btn.textContent = open ? '收起' : '展开更新内容';
+  });
+
+  /* ---------------- 固件版本速查 ---------------- */
+  var fwCache = null;
+  var fwOpen = false;
+  var fwGroup = '';
+  var fwQ = '';
+  var fwSort = 'date';
+  var fwModels = [];          // 已筛选的型号（持久化到 localStorage）
+  var fwPickDraft = new Set();
+  var fwPickQ = '';
+  var fwPickOpen = false;
+  var fwPickVisibleCache = [];
+  var FW_LS = 'sony_fw_models_v1';
+
+  function readFwModels(){
+    try {
+      var raw = localStorage.getItem(FW_LS);
+      if (!raw) return [];
+      var arr = JSON.parse(raw);
+      if (!Array.isArray(arr)) return [];
+      var seen = {}, out = [];
+      arr.forEach(function(m){
+        if (typeof m === 'string' && m && !seen[m]) { seen[m] = 1; out.push(m); }
+      });
+      return out;
+    } catch (err) { return []; }
+  }
+  function writeFwModels(arr){
+    try {
+      if (arr && arr.length) localStorage.setItem(FW_LS, JSON.stringify(arr));
+      else localStorage.removeItem(FW_LS);
+      return true;
+    } catch (err) { return false; }
+  }
+  function fwInScope(x){
+    return !fwModels.length || fwModels.indexOf(x.m) >= 0;
+  }
+
+  // 从标题 / 正文里提取版本号（官网固件标题有的写 Ver.x，有的只写在正文里）
+  function fwVerOf(it){
+    if (it.ver) return it.ver;
+    var t = it.title || '', c = it.content || '';
+    var m = t.match(/(?:^|[\s(（/])V(\d+(?:\.\d+)+)/);
+    if (m) return m[1];
+    m = t.match(/(?:Version|Ver\.?|版本)\s*[:：]?\s*([0-9A-Za-z][0-9A-Za-z._-]{1,24})/i);
+    if (m) return m[1].replace(/[.。]+$/, '');
+    m = c.match(/PKG[0-9][0-9A-Za-z.*]*/);
+    if (m) return m[0];
+    m = c.match(/(?:软件版本到|升级到|更新到|版本到)[^“”"]{0,16}[“"]([0-9A-Za-z][0-9A-Za-z.*_-]{1,29})[”"]/);
+    if (m) return m[1];
+    m = c.match(/[“"]([0-9A-Za-z][0-9A-Za-z.*_-]{1,29})[”"]/);
+    if (m && /\d/.test(m[1])) return m[1];
+    m = c.match(/(?:版本号?|Version|Ver\.?)\s*[:：]?\s*\n?\s*([0-9][0-9A-Za-z.]{1,24})/i);
+    if (m) return m[1].replace(/[.。]+$/, '');
+    m = c.match(/固件升级到\s*([0-9A-Za-z][0-9A-Za-z._-]{1,24})/);
+    if (m) return m[1];
+    return '';
+  }
+
+  function fwVerLabel(v){
+    if (!v) return '—';
+    if (/^[A-Za-z]/.test(v)) return v;
+    return 'Ver ' + v;
+  }
+
+  // 型号别名：ILCE-7M4 -> A7M4 / A7RM5 -> A7R5，方便按口语简称搜索
+  function fwAlias(m){
+    var out = m;
+    var mm = m.match(/^ILCE-(.+)$/);
+    if (mm) {
+      var rest = mm[1];
+      out += ' A' + rest;
+      var m2 = rest.match(/^(\d+)([A-Z])M(\d.*)$/);
+      if (m2) out += ' A' + m2[1] + m2[2] + m2[3];
+    }
+    return out.toLowerCase();
+  }
+
+  function fwBuild(){
+    if (fwCache) return fwCache;
+    var byModel = {};
+    state.items.forEach(function(it){
+      if (it.kind !== 'firm') return;
+      var title = it.title || '';
+      // 跳过历史通用列表（含全部机型）与非固件类通知
+      if ((it.models || []).length > 100) return;
+      if (/帮助指南|通知|公告|终止/.test(title)) return;
+      var v = fwVerOf(it);
+      var gs = (it.cats || []).map(groupOf);
+      var g = gs.filter(function(x){ return x !== '其他'; })[0] || gs[0] || '其他';
+      var t = it.time || '';
+      (it.models || []).forEach(function(m){
+        var cur = byModel[m];
+        if (!cur) {
+          byModel[m] = {m: m, ver: v, time: t, url: it.url, title: title, group: g, hasVer: !!v, alias: fwAlias(m)};
+          return;
+        }
+        if (v && !cur.hasVer) {
+          byModel[m] = {m: m, ver: v, time: t, url: it.url, title: title, group: g, hasVer: true, alias: cur.alias};
+        } else if (!!v === cur.hasVer && t > cur.time) {
+          byModel[m] = {m: m, ver: v, time: t, url: it.url, title: title, group: g, hasVer: !!v, alias: cur.alias};
+        }
+      });
+    });
+    var list = Object.keys(byModel).map(function(k){ return byModel[k]; });
+    var groups = {};
+    list.forEach(function(x){ (groups[x.group] = groups[x.group] || []).push(x); });
+    Object.keys(groups).forEach(function(g){
+      groups[g].sort(function(a, b){ return a.m.localeCompare(b.m, 'zh-Hans-CN', {numeric: true}); });
+    });
+    fwCache = {list: list, groups: groups};
+    return fwCache;
+  }
+
+  function fwRenderSub(){
+    var data = fwBuild();
+    var withVer = 0, recent = 0, scoped = 0;
+    data.list.forEach(function(x){
+      if (!fwInScope(x)) return;
+      scoped++;
+      if (x.ver) withVer++;
+      if (isRecent({time: x.time})) recent++;
+    });
+    if (fwModels.length) {
+      $('fwSub').innerHTML = '仅显示已筛选的 <b>' + fwModels.length + '</b> 个型号（共 ' + data.list.length +
+        ' 个型号中匹配 <b>' + scoped + '</b> 个，' + recent + ' 个近 30 天有更新，橙色日期）；筛选结果保存在本机，下次打开继续生效。' +
+        ' <button class="fw-unpick" type="button" data-fw-unpick>显示全部型号</button>';
+      return;
+    }
+    $('fwSub').innerHTML = '按型号汇总官网固件下载记录里<b>最新一条</b>的版本号与更新日期：共 <b>' + data.list.length +
+      '</b> 个型号（' + withVer + ' 个有版本号，' + recent + ' 个近 30 天有更新，橙色日期）。到店时对照机器里的版本号即可，点任意一行可查看官网原文。';
+  }
+
+  function fwRenderChips(){
+    var data = fwBuild();
+    var counts = {}, scoped = 0;
+    data.list.forEach(function(x){
+      if (!fwInScope(x)) return;
+      scoped++;
+      counts[x.group] = (counts[x.group] || 0) + 1;
+    });
+    var html = '<button class="fw-chip' + (fwGroup ? '' : ' on') + '" type="button" data-g="">全部<i>' + scoped + '</i></button>';
+    CAT_GROUPS.forEach(function(g){
+      var n = counts[g.name] || 0;
+      if (!n) return;
+      html += '<button class="fw-chip' + (fwGroup === g.name ? ' on' : '') + '" type="button" data-g="' + esc(g.name) + '">' + esc(g.name) + '<i>' + n + '</i></button>';
+    });
+    $('fwCats').innerHTML = html;
+  }
+
+  function fwRenderBody(){
+    var data = fwBuild();
+    var q = fwQ.trim().toLowerCase();
+    var html = '';
+    CAT_GROUPS.forEach(function(g){
+      if (fwGroup && g.name !== fwGroup) return;
+      var rows = (data.groups[g.name] || []).filter(function(x){
+        if (!fwInScope(x)) return false;
+        if (!q) return true;
+        return x.alias.indexOf(q) >= 0 || (x.ver && x.ver.toLowerCase().indexOf(q) >= 0);
+      });
+      if (!rows.length) return;
+      if (fwSort === 'date') {
+        rows.sort(function(a, b){
+          return (b.time || '').localeCompare(a.time || '') || a.m.localeCompare(b.m, 'zh-Hans-CN', {numeric: true});
+        });
+      }
+      html += '<section class="fw-sec"><div class="fw-sec-h"><b>' + esc(g.name) + '</b><span>' + rows.length + ' 个型号</span></div><div class="fw-table">';
+      rows.forEach(function(x){
+        var recent = isRecent({time: x.time});
+        html += '<a class="fw-row" href="' + esc(x.url) + '" target="_blank" rel="noopener" title="' + esc(x.title) + '">' +
+          '<span class="m">' + esc(x.m) + '</span>' +
+          '<span class="v' + (x.ver ? '' : ' none') + '">' + esc(fwVerLabel(x.ver)) + '</span>' +
+          '<span class="d' + (recent ? ' recent' : '') + '">' + esc((x.time || '').slice(0, 10)) + '</span>' +
+          '<span class="go">官网 ↗</span>' +
+        '</a>';
+      });
+      html += '</div></section>';
+    });
+    $('fwBody').innerHTML = html || '<div class="fw-empty">' + (q
+      ? '没有匹配「' + esc(fwQ.trim()) + '」的型号或版本号'
+      : (fwModels.length ? '已筛选的型号里暂无固件记录，可在「筛选型号」里重新选择' : '该品类下暂无固件记录')) + '</div>';
+  }
+
+  function openFw(){
+    fwOpen = true;
+    closeFwPick();
+    $('fwModal').classList.add('show');
+    updateFwPickBtn();
+    fwRenderSub(); fwRenderChips(); fwRenderBody();
+    $('fwBody').scrollTop = 0;
+  }
+  function closeFw(){
+    fwOpen = false;
+    closeFwPick();
+    $('fwModal').classList.remove('show');
+  }
+  function fwReset(){
+    fwCache = null;
+    if (fwOpen) {
+      updateFwPickBtn();
+      fwRenderSub(); fwRenderChips(); fwRenderBody();
+      if (fwPickOpen) renderFwPick(true);
+    }
+  }
+
+  /* ---- 型号筛选面板 ---- */
+  function fwPickAll(){
+    var data = fwBuild();
+    var seen = {}, out = [];
+    data.list.forEach(function(x){
+      seen[x.m] = 1;
+      out.push({m: x.m, group: x.group, alias: x.alias});
+    });
+    fwModels.forEach(function(m){
+      if (seen[m]) return;
+      seen[m] = 1;
+      out.push({m: m, group: '无固件记录', alias: fwAlias(m)});
+    });
+    out.sort(function(a, b){ return a.m.localeCompare(b.m, 'zh-Hans-CN', {numeric: true}); });
+    return out;
+  }
+  function fwPickVisible(){
+    var q = fwPickQ.trim().toLowerCase();
+    return fwPickAll().filter(function(x){
+      return !q || x.alias.indexOf(q) >= 0;
+    });
+  }
+  function renderFwPick(keepScroll){
+    var box = $('fwPickList');
+    var st = box.scrollTop;
+    var keys = fwPickVisible();
+    var html = '';
+    keys.forEach(function(x){
+      var on = fwPickDraft.has(x.m);
+      html += '<label class="mp-item"><input type="checkbox" data-m="' + esc(x.m) + '"' + (on ? ' checked' : '') + '>' +
+        '<span class="mp-name">' + esc(x.m) + '</span><span class="mp-n">' + esc(x.group) + '</span></label>';
+    });
+    var q = fwPickQ.trim();
+    box.innerHTML = html || '<div class="mp-empty">' + (q ? '没有匹配「' + esc(q) + '」的型号' : '暂无型号数据') + '</div>';
+    box.scrollTop = keepScroll ? st : 0;
+    fwPickVisibleCache = keys;
+    syncFwPickMeta(keys);
+  }
+  function syncFwPickMeta(keys){
+    if (keys === undefined) keys = fwPickVisibleCache;
+    var all = keys.length > 0, some = false;
+    for (var i = 0; i < keys.length; i++) {
+      if (fwPickDraft.has(keys[i].m)) some = true; else all = false;
+    }
+    var allBox = $('fwPickAll');
+    allBox.checked = all;
+    allBox.indeterminate = !all && some;
+    allBox.disabled = !keys.length;
+    var arr = Array.from(fwPickDraft);
+    $('fwPickPicked').textContent = arr.length
+      ? '已选：' + arr.slice(0, 2).join('、') + (arr.length > 2 ? ' 等 ' + arr.length + ' 个' : '')
+      : '未选择';
+    $('fwPickPicked').title = arr.length ? arr.join('、') : '';
+  }
+  function updateFwPickBtn(){
+    var b = $('fwPick'), t = $('fwPickTxt');
+    if (fwModels.length) {
+      b.classList.add('on');
+      t.innerHTML = '已选 <b>' + fwModels.length + '</b> 个型号';
+      b.title = '已筛选 ' + fwModels.length + ' 个型号：' + fwModels.join('、');
+    } else {
+      b.classList.remove('on');
+      t.textContent = '筛选型号';
+      b.title = '只显示指定的型号，筛选结果保存在本机浏览器，下次打开继续生效';
+    }
+  }
+  function openFwPick(){
+    fwPickDraft = new Set(fwModels);
+    fwPickQ = '';
+    $('fwPickQ').value = '';
+    $('fwPickQWrap').classList.remove('has');
+    $('fwPickPanel').hidden = false;
+    fwPickOpen = true;
+    $('fwPick').setAttribute('aria-expanded', 'true');
+    renderFwPick();
+    setTimeout(function(){ try { $('fwPickQ').focus(); } catch (err) {} }, 30);
+  }
+  function closeFwPick(){
+    $('fwPickPanel').hidden = true;
+    fwPickOpen = false;
+    $('fwPick').setAttribute('aria-expanded', 'false');
+  }
+  function fwApplyPick(){
+    var arr = Array.from(fwPickDraft).sort(function(a, b){
+      return a.localeCompare(b, 'zh-Hans-CN', {numeric: true});
+    });
+    fwModels = arr;
+    if (!writeFwModels(fwModels)) toast('浏览器禁用了本地存储，本次筛选无法记住', false);
+    fwPickQ = '';
+    $('fwPickQ').value = '';
+    $('fwPickQWrap').classList.remove('has');
+    updateFwPickBtn();
+    fwRenderSub(); fwRenderChips(); fwRenderBody();
+    renderFwPick();
+    $('fwBody').scrollTop = 0;
+  }
+
+  $('fwOpen').addEventListener('click', openFw);
+  $('fwModal').addEventListener('click', function(e){
+    if (e.target.closest('[data-fw-close]')) closeFw();
+  });
+  $('fwPick').addEventListener('click', function(e){
+    e.stopPropagation();
+    if (fwPickOpen) closeFwPick(); else openFwPick();
+  });
+  $('fwPickPanel').addEventListener('click', function(e){ e.stopPropagation(); });
+  document.addEventListener('click', function(e){
+    if (!fwPickOpen) return;
+    if (e.target.closest && (e.target.closest('#fwPickPanel') || e.target.closest('#fwPick'))) return;
+    closeFwPick();
+  });
+  var fwPickTimer = null;
+  $('fwPickQ').addEventListener('input', function(){
+    var v = this.value;
+    $('fwPickQWrap').classList.toggle('has', !!v);
+    clearTimeout(fwPickTimer);
+    fwPickTimer = setTimeout(function(){ fwPickQ = v; renderFwPick(); }, 90);
+  });
+  $('fwPickClr').addEventListener('click', function(){
+    $('fwPickQ').value = ''; $('fwPickQWrap').classList.remove('has');
+    fwPickQ = ''; renderFwPick(); $('fwPickQ').focus();
+  });
+  $('fwPickList').addEventListener('change', function(e){
+    var cb = e.target.closest('input[data-m]');
+    if (!cb) return;
+    var m = cb.getAttribute('data-m');
+    if (cb.checked) fwPickDraft.add(m); else fwPickDraft.delete(m);
+    syncFwPickMeta();
+  });
+  $('fwPickAll').addEventListener('change', function(){
+    var keys = fwPickVisible();
+    if (this.checked) keys.forEach(function(x){ fwPickDraft.add(x.m); });
+    else keys.forEach(function(x){ fwPickDraft.delete(x.m); });
+    renderFwPick(true);
+  });
+  $('fwPickAdd').addEventListener('click', function(){
+    if (!fwPickDraft.size) { toast('请先搜索并勾选要筛选的型号', false); return; }
+    fwApplyPick();
+    $('fwPickQ').focus();
+    toast('已筛选 ' + fwModels.length + ' 个型号，可继续搜索添加', true);
+  });
+  $('fwPickOk').addEventListener('click', function(){
+    fwApplyPick();
+    closeFwPick();
+    toast(fwModels.length ? '已筛选 ' + fwModels.length + ' 个型号（下次打开继续生效）' : '已显示全部型号', true);
+  });
+  $('fwPickCancel').addEventListener('click', function(){ closeFwPick(); });
+  $('fwPickClear').addEventListener('click', function(){
+    fwPickDraft = new Set();
+    fwModels = [];
+    writeFwModels([]);
+    fwPickQ = ''; $('fwPickQ').value = ''; $('fwPickQWrap').classList.remove('has');
+    closeFwPick();
+    updateFwPickBtn(); fwRenderSub(); fwRenderChips(); fwRenderBody();
+    $('fwBody').scrollTop = 0;
+    toast('已清除型号筛选，显示全部型号', true);
+  });
+  $('fwSub').addEventListener('click', function(e){
+    if (!e.target.closest('[data-fw-unpick]')) return;
+    fwModels = [];
+    writeFwModels([]);
+    updateFwPickBtn(); fwRenderSub(); fwRenderChips(); fwRenderBody();
+    $('fwBody').scrollTop = 0;
+    toast('已显示全部型号', true);
+  });
+  $('fwCats').addEventListener('click', function(e){
+    var c = e.target.closest('.fw-chip');
+    if (!c) return;
+    fwGroup = c.getAttribute('data-g') || '';
+    fwRenderChips(); fwRenderBody();
+    $('fwBody').scrollTop = 0;
+  });
+  $('fwSort').addEventListener('click', function(){
+    fwSort = fwSort === 'date' ? 'model' : 'date';
+    $('fwSort').textContent = fwSort === 'date' ? '按更新日期 ↓' : '按型号 A→Z';
+    fwRenderBody();
+    $('fwBody').scrollTop = 0;
+  });
+  var fwTimer = null;
+  $('fwQ').addEventListener('input', function(){
+    var v = this.value;
+    $('fwSearchWrap').classList.toggle('has', !!v);
+    clearTimeout(fwTimer);
+    fwTimer = setTimeout(function(){
+      fwQ = v; fwRenderBody(); $('fwBody').scrollTop = 0;
+    }, 120);
+  });
+  $('fwClr').addEventListener('click', function(){
+    $('fwQ').value = ''; $('fwSearchWrap').classList.remove('has');
+    fwQ = ''; fwRenderBody(); $('fwQ').focus();
+  });
+
+  /* ---------------- 提示 ---------------- */
+  var toastTimer = null;
+  function toast(msg, ok){
+    var t = $('toast');
+    $('toastTxt').textContent = msg;
+    t.querySelector('svg') && t.querySelector('svg').remove();
+    if (ok !== undefined) {
+      var icon = document.createElement('span');
+      icon.style.display = 'flex';
+      icon.innerHTML = ok
+        ? '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#5fe0ab" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>'
+        : '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#ffd166" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.2v.1"/></svg>';
+      t.insertBefore(icon, t.firstChild);
+    }
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 3400);
+  }
+
+  /* ---------------- 在线数据：加载 / 一键更新 ---------------- */
+  var busy = false;
+  var syncTimer = null;
+  var CACHE_KEY = 'sony_mobile_cache_v1';
+
+  function setPill(text, short, live){
+    $('statusText').textContent = text;
+    $('statusShort').textContent = short;
+    $('statusPill').classList.toggle('live', !!live);
+  }
+  function readCache(){
+    try {
+      var raw = localStorage.getItem(CACHE_KEY);
+      if (!raw) return null;
+      var obj = JSON.parse(raw);
+      if (!obj || !Array.isArray(obj.items) || !obj.items.length) return null;
+      return obj;
+    } catch (e) { return null; }
+  }
+  function writeCache(obj){
+    try {
+      localStorage.setItem(CACHE_KEY, JSON.stringify({updatedAt: obj.updatedAt || '', items: obj.items || []}));
+    } catch (e) { /* 空间不足或隐私模式时忽略，Service Worker 仍会缓存一份 */ }
+  }
+
+  // 增量合并：以当前数据为基准，用新数据补充 / 更新，不丢已有条目
+  function mergeRemote(remote){
+    var map = new Map();
+    state.items.forEach(function(i){ map.set(i.id, i); });
+    var added = [];
+    (remote || []).forEach(function(r){
+      var o = map.get(r.id);
+      if (!o) { added.push(r); map.set(r.id, r); return; }
+      var m = Object.assign({}, o, r);
+      if (o.content && o.content.length) m.content = o.content;
+      else if (r.content) m.content = r.content;
+      // 接口的 modelName 常比详情页少或含多余项，已有条目保留本地列表
+      if (o.models && o.models.length) m.models = o.models;
+      else m.models = r.models || o.models || [];
+      var rc = r.cats || [];
+      if (!rc.length || (rc.length === 1 && rc[0] === 'other|未分类' && o.cats && o.cats.length)) {
+        m.cats = o.cats || rc || ['other|未分类'];
+      } else if (o.cats && o.cats.length === rc.length && rc.every(function(c){ return o.cats.indexOf(c) >= 0; })) {
+        m.cats = o.cats;
+      } else {
+        m.cats = rc;
+      }
+      if (o.ver && !r.ver) m.ver = o.ver;
+      if (o.ext && !r.ext) m.ext = o.ext;
+      map.set(r.id, m);
+    });
+    var merged = Array.from(map.values());
+    merged.sort(function(a, b){ return (b.time || '').localeCompare(a.time || ''); });
+    return {merged: merged, added: added};
+  }
+
+  function renderAll(){
+    renderHead(); renderCats(); renderYears(); renderModels(); renderRecent(); updateDefaultBtn(); renderList();
+    fwReset();
+  }
+  function showApp(){ $('loading').hidden = true; }
+
+  // 首次载入（服务端或本地缓存）：整包替换，不标记「本次新增」
+  function loadInitial(payload){
+    state.items = (payload.items || []).slice();
+    state.updatedAt = payload.updatedAt || '';
+    state.newIds = new Set();
+    state.newOnly = false;
+    state.limit = PAGE;
+    $('newChip').classList.remove('show');
+    renderAll();
+  }
+
+  // 一键更新后的合并：只把本次新增标出来
+  function loadUpdated(payload, addedIds){
+    var res = mergeRemote(payload.items || []);
+    state.items = res.merged;
+    state.updatedAt = payload.updatedAt || fmtNow();
+    state.newIds = new Set(addedIds || []);
+    state.newOnly = false;
+    state.limit = PAGE;
+    $('newChip').classList.remove('on');
+    if (state.newIds.size) {
+      $('newChipTxt').textContent = '本次新增 ' + state.newIds.size + ' 条';
+      $('newChip').classList.add('show');
+    } else {
+      $('newChipTxt').textContent = '本次新增 0 条';
+      $('newChip').classList.remove('show');
+    }
+    renderAll();
+  }
+
+  function startSyncTimer(){
+    var t0 = Date.now();
+    $('syncBar').hidden = false;
+    $('syncTxt').textContent = '正在获取最新数据…';
+    $('syncEl').textContent = '0s';
+    clearInterval(syncTimer);
+    syncTimer = setInterval(function(){
+      var s = Math.round((Date.now() - t0) / 1000);
+      $('syncEl').textContent = s + 's';
+      if (s >= 4) $('syncTxt').textContent = '正在从数据仓库拉取最新公告与固件…';
+      if (s >= 15) $('syncTxt').textContent = '网络较慢，正在继续获取…';
+    }, 1000);
+  }
+  function stopSyncTimer(){
+    clearInterval(syncTimer);
+    syncTimer = null;
+    $('syncBar').hidden = true;
+  }
+
+  async function refresh(){
+    if (busy) return;
+    if (navigator.onLine === false) {
+      toast('当前没有网络，已显示上次同步的数据', false);
+      return;
+    }
+    busy = true;
+    var btn = $('refreshBtn');
+    btn.disabled = true;
+    btn.classList.add('busy');
+    $('refreshText').textContent = '更新中…';
+    startSyncTimer();
+    try {
+      var r = await fetch('data.json?t=' + Date.now(), {cache: 'no-store'});
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      var data = await r.json();
+      if (!data || !Array.isArray(data.items) || !data.items.length) throw new Error('数据为空');
+      var known = new Set(state.items.map(function(x){ return x.id; }));
+      var added = data.items.filter(function(x){ return !known.has(x.id); });
+      loadUpdated(data, added.map(function(x){ return x.id; }));
+      writeCache({updatedAt: state.updatedAt, items: state.items});
+      setPill('已是最新', '在线', true);
+      var annN = 0, firmN = 0;
+      added.forEach(function(x){ if (x.kind === 'ann') annN++; else firmN++; });
+      if (added.length) {
+        toast('更新完成：新增 ' + added.length + ' 条（公告 ' + annN + ' · 固件 ' + firmN + '），共 ' + state.items.length + ' 条', true);
+      } else {
+        toast('已是最新，共 ' + state.items.length + ' 条（数据同步于 ' + (state.updatedAt || '未知') + '）', true);
+      }
+      window.scrollTo({top: 0, behavior: 'smooth'});
+    } catch (err) {
+      setPill('更新失败', '失败', false);
+      toast('更新失败：' + (err && err.message ? err.message : '网络异常') + '，请稍后再试', false);
+    } finally {
+      stopSyncTimer();
+      busy = false;
+      btn.disabled = false;
+      btn.classList.remove('busy');
+      $('refreshText').textContent = '一键更新';
+    }
+  }
+  $('refreshBtn').addEventListener('click', refresh);
+
+  $('statusPill').addEventListener('click', function(){
+    if (busy) return;
+    toast('数据更新时间：' + (state.updatedAt || '未知') + '，共 ' + state.items.length + ' 条（每 2 小时自动同步官网）', true);
+  });
+
+  $('loadingRetry').addEventListener('click', function(){
+    $('loadingRetry').hidden = true;
+    $('loadingTxt').textContent = '正在加载数据…';
+    boot();
+  });
+
+  window.addEventListener('online', function(){ setPill('已是最新', '在线', true); });
+  window.addEventListener('offline', function(){ setPill('离线数据', '离线', false); });
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') {
+      if (fwPickOpen) { closeFwPick(); return; }
+      closePanels(); closeFw();
+    }
+  });
+
+  async function boot(){
+    var cached = readCache();
+    if (cached) {
+      loadInitial(cached);
+      showApp();
+      setPill('已加载缓存', '缓存', false);
+    } else {
+      $('loading').hidden = false;
+    }
+    try {
+      var r = await fetch('data.json?t=' + Date.now(), {cache: 'no-store'});
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      var data = await r.json();
+      if (!data || !Array.isArray(data.items) || !data.items.length) throw new Error('数据为空');
+      var fromCache = r.headers.get('x-sony-cache') === '1';
+      var offline = fromCache || navigator.onLine === false;
+      if (!cached || data.updatedAt !== state.updatedAt || data.items.length !== state.items.length) {
+        loadInitial(data);
+      }
+      writeCache(data);
+      showApp();
+      setPill(offline ? '离线数据' : '已是最新', offline ? '离线' : '在线', !offline);
+    } catch (err) {
+      if (cached) {
+        showApp();
+        setPill('离线数据', '离线', false);
+      } else {
+        $('loading').hidden = false;
+        $('loadingTxt').textContent = '加载失败：' + (err && err.message ? err.message : '网络异常');
+        $('loadingRetry').hidden = false;
+      }
+    }
+  }
+
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function(){
+      navigator.serviceWorker.register('sw.js').catch(function(){});
+    });
+  }
+
+  /* ---------------- 启动 ---------------- */
+  state.defaultGroups = readDefaultGroups();
+  fwModels = readFwModels();
+  updateFwPickBtn();
+  state.groups = state.defaultGroups.slice();
+  boot();
+})();
+</script>
+</body>
+</html>

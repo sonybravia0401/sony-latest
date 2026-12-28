@@ -1,0 +1,41 @@
+name: 同步索尼官网数据
+
+on:
+  schedule:
+    # 每 2 小时自动同步一次（UTC 时间，约北京时间 0:07、2:07、4:07 …）
+    - cron: '7 */2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-sony-data
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 准备 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 抓取并合并官网数据
+        run: node scripts/update.mjs
+
+      - name: 有变化时提交
+        run: |
+          if [ -z "$(git status --porcelain -- data.json last-run.txt)" ]; then
+            echo "数据无变化，跳过提交"
+            exit 0
+          fi
+          git config user.name "sony-update-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data.json last-run.txt
+          git commit -m "chore: 自动同步官网数据 $(TZ=Asia/Shanghai date +'%Y-%m-%d %H:%M')"
+          git push

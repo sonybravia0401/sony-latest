@@ -1,0 +1,12 @@
+{
+  "name": "sony-latest",
+  "version": "1.0.0",
+  "private": true,
+  "description": "索尼中国服务与支持官网「最新发布」全部公告与固件汇总（GitHub Pages 版，Actions 定时同步）",
+  "scripts": {
+    "update": "node scripts/update.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
