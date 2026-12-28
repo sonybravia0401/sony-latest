@@ -4,7 +4,8 @@
 
 ## 在线访问
 
-- 页面地址：`https://<你的 GitHub 用户名>.github.io/<仓库名>/`
+- 页面地址：`https://sonybravia0401.github.io/sony-latest/`
+- 仓库地址：`https://github.com/sonybravia0401/sony-latest`
 - 手机浏览器打开后，可在菜单里选「添加到主屏幕」，像 App 一样从桌面打开，支持离线查看上次数据。
 
 ## 数据怎么更新
